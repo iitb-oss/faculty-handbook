@@ -140,3 +140,7 @@ Item is priced below Rs. 1 lakh and a direct market purchase is used.
   holds the justification and appears on the GFR printout.
 - *Devices for professional use from donation projects (Dean (ACR)):*
   attach a scanned, signed "Undertaking" to the PR in ERP.
+
+## Disposal of scrap
+
+Scrap disposal proposals must use the Materials Management Division's current Survey Committee Statement (Excel) and Survey Committee Report templates, available on the [MMD disposal page](http://internal.iitb.ac.in/imcwork/csinfo/disposal.html) (internal network). The Statement calculates depreciated value automatically and has separate sheets for G-Waste and E-Waste. Enter the date of acquisition and original price accurately, do not overwrite the formula cells, and have the Survey Committee complete and authenticate both documents before submitting them to MMD.

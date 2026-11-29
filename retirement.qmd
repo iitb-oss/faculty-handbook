@@ -154,7 +154,7 @@ applicable for all employees who joined the Institute on or after
 1.1.2004. The ₹ 25,00,000 gratuity limit also applies to these employees. The funds are managed by the National Security Depository
 Ltd (NSDL). In particular, contributions into the NPS are eligible for
 tax benefits as mentioned at the [NPS CRA
-website](https://www.npscra.nsdl.co.in/tax-benefits-under-nps.php). A subscriber can make partial withdrawal after joining the NPS after 10 years, not exceeding twenty-five per cent of the contributions made by him/her and excluding contribution made by employer, if any, at any time before exit from National Pension System subject to the terms and conditions, purpose, frequency and limits specified under Regulations 8 of PFRDA (Exits & Withdrawals under the NPS), Regulations, 2015. The guidelines for partial withdrawal can be accessed at [this link](https://www.npscra.nsdl.co.in/download/Annexure_PFRDA_Circular_CRA_PO_RI_Master_2016_003.pdf).
+website](https://www.npscra.nsdl.co.in/tax-benefits-under-nps.php). Partial withdrawals during service are described [below](#sec-nps-partial).
 
 What
 follows is the information on NPS for Central Government
@@ -176,6 +176,14 @@ account number is known as the Permanent Retirement Account Number
    ceiling to be decided by the Government, your contribution, along
    with the contribution by the employer, will be invested by NSDL in
    debt instruments and stocks (85% fixed income and 15% equity).
+   Under the Central Government default pattern, the money is split
+   roughly equally among three pension funds: the SBI, LIC and UTI
+   Central Government Default Schemes. Each fund invests in equity,
+   corporate bonds and government bonds. The actual equity share can
+   drift above the nominal 15%; recent portfolio disclosures showed
+   about 23% equity. To see the current allocation, check your CRA
+   account or statement, or the monthly portfolio disclosure on each
+   pension fund's website.
 2. _A voluntary Tier- II Savings Account:_ A purely optional savings
    scheme without any tax benefit, from which withdrawals and loans
    are permitted. No matching contribution from the employer/Government will
@@ -213,6 +221,86 @@ withdrawals work, including:
 
   - Since these rules have changed in the recent past, it is best to
     refer to the [NPS CRA FAQ](https://npscra.nsdl.co.in/nps-faq-withdrawal.php) for accurate information.
+
+#### Partial withdrawals during service {#sec-nps-partial}
+After 10 years in the NPS, you can make up to four partial withdrawals
+from your Tier-I account during your career, for specified reasons.
+Each withdrawal is limited to 25% of your own contributions (not the
+employer's) made since your previous withdrawal, or since joining for
+the first one. The withdrawal is tax free and needs only a
+self-declaration of the reason, not documentary proof. The permitted
+reasons are:
+
+  - higher education of your children, including a legally adopted child;
+  - marriage of your children, including a legally adopted child;
+  - once only, purchase or construction of a residential house or flat
+    in your own name or jointly with your legally wedded spouse. This
+    is not allowed if you already own a house or flat, individually or
+    jointly, other than ancestral property;
+  - medical treatment or hospitalisation of yourself, your spouse, your
+    children (including legally adopted children) or your parents;
+  - medical and incidental expenses from your own disability or
+    incapacitation;
+  - settling a loan from a regulated financial institution against
+    which a lien or charge is marked on your pension account.
+
+Since 40% of the corpus must buy an annuity at retirement, partial
+withdrawals are a way to reduce how much money stays locked in. A
+common occasion is a child entering college. Buying your first house
+is another; at that time, also check whether Section 54F of the Income
+Tax Act can reduce capital gains tax on investments you sell to fund
+the purchase.
+
+To apply:
+
+1. Give the administration a cancelled cheque or other confirmation of
+   your bank account, if you have not already done so. The online
+   option is enabled after this.
+2. Log in to the [NPS CRA](https://npscra.nsdl.co.in/) system and
+   choose Tier-I partial withdrawal, with a self-declaration of the
+   reason.
+3. Email a screenshot of the submitted request to the administration.
+   Once they approve it, the amount is credited to your bank account.
+
+The conditions are set by Regulation 8 of the PFRDA (Exits and
+Withdrawals under the NPS) Regulations, 2015; see the [PFRDA
+guidelines on partial
+withdrawal](https://www.npscra.nsdl.co.in/download/Annexure_PFRDA_Circular_CRA_PO_RI_Master_2016_003.pdf).
+
+#### UPS and other options not available to IIT employees
+Several options that the Government has given Central Government
+employees under the NPS have not been extended to Centrally Funded
+Technical Institutions (CFTIs) such as IIT Bombay. As of March 2026:
+
+  - _Unified Pension Scheme (UPS):_ introduced in August 2024 as an
+    option for Central Government employees under the NPS, with an
+    assured pension of 50% of basic pay plus DA on retirement
+    ([PIB release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2048607)).
+    IIT employees cannot opt for it, so NPS remains the only scheme.
+  - _LC75 and BLC investment patterns:_ the higher-equity life-cycle
+    options offered to Government employees from October 2025
+    ([PIB release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2182253))
+    are not available in IIT employees' Tier-I accounts.
+  - _Rule 10 of the CCS (Implementation of NPS) Rules, 2021:_ this lets
+    Government employees choose old-pension-rule benefits (family
+    pension, death gratuity, or invalid pension and gratuity) on death,
+    disablement or invalidation during service. The Ministry of
+    Education has said this cannot be extended to IIT employees. On
+    death in service, the nominee therefore receives 20% of the NPS
+    corpus as a lumpsum and 80% must be used to buy an annuity.
+
+Prof. Kumar Appaiah (EE) has set out these gaps in a [letter to the
+Faculty Forum](https://bighome.iitb.ac.in/index.php/s/9G8cPGfMdnkokD7)
+and a short [slide
+summary](https://docs.google.com/presentation/d/1_glZpNRaPCW_Kymq2gchyT-KDULaSBEJPeFIMeUTGVQ/),
+and the Faculty Forum has proposed taking the matter up with the
+Ministry. His earlier comparison of [UPS vs
+NPS](https://freefincal.com/ups-vs-nps-which-should-i-choose-for-retirement/)
+is useful background if the UPS option is extended to IITs.
+
+*Source:* [Ministry of Education letter F.No.23-11/2023-TS-I dated
+03.06.2025](https://owncloud.iitd.ac.in/nextcloud/index.php/s/beHBR3GSyFR8Wn4)
+on Rule 10.
 
 Up to date information on NPS and details on accessing your account balance
 online are available at the [NPS CRA website](https://npscra.nsdl.co.in/).
@@ -290,7 +378,7 @@ online are available at the [NPS CRA website](https://npscra.nsdl.co.in/).
 
 The Institute has two schemes to take care of your and your spouse's medical requirements after retirement. Both the schemes are contributory.
 
-1. _Contributory Medical Scheme (CMS):_ The scheme entitles you and your spouse to avail of OPD treatment in the IIT Hospital. You have to pay a one time ₹ 8000 to join the scheme. All OPD facilities of the IIT Hospital (consultancy, diagnostic tests etc.) can be availed by employee and his/her spouse. Medicines available at the Pharmacy are also given to CMS members without charge. However, no indoor hospitalization is possible and no reimbursement of any kind is provided.
+1. _Contributory Medical Scheme (CMS):_ The scheme entitles you and your spouse to avail of OPD treatment in the IIT Hospital. You have to pay a one time ₹ 8000 to join the scheme. All OPD facilities of the IIT Hospital (consultancy, diagnostic tests etc.) can be availed by employee and his/her spouse. Medicines available at the Pharmacy are also given to CMS members without charge. However, no indoor hospitalization is possible and no reimbursement of any kind is provided. CMS members can book follow-up appointments with visiting specialists on WhatsApp at +91 9769865005 (no phone calls): send the patient's name, CMS number, the specialist's name and a clear photo of the last OPD paper from that specialist, between 11:00 AM and 3:00 PM on working days. The Hospital replies on WhatsApp after 4:00 PM with the next available slot. New consultations and urgent or same-day appointments cannot be booked this way.
 2. _Post-Retirement Medical Scheme (PRMS):_ Under this scheme, there are two types of medical benefits provided to IIT Bombay employees. These are:
  a) In-service medical benefits
  b) Out-service medical benefits

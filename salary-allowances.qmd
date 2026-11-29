@@ -122,6 +122,24 @@ Level 10 or 11, with increments based on experience, plus D.A.
      any time.
 
    Other existing terms of Chair Professorship continue.
+
+   The Dean (FA) office advertises vacant and falling-vacant Named Chair
+   Professorships, with the vacancy list and extracts from the MoUs.
+   Apply on [MyIITB](https://my.iitb.ac.in) → PRAGATI → Chair
+   Professorship → "Apply for Chair Professorship", using your LDAP
+   credentials. The DPC of your academic unit helps the Head fill in
+   departmental averages for the preceding five calendar years. The
+   Head sends the signed DPC minutes, your CV, the summary sheets filled
+   by you and by the Head, your 3 best papers and 8 peer reviewers. You
+   give the Head four reviewers at the level of Professor (former
+   advisers and co-authors may be included); the Head and DPC add four
+   more. No IITB faculty member may be a peer reviewer. Chair
+   Professors whose terms have ended or are ending may apply for
+   re-nomination through the same process, except that the DPC need not
+   forward their applications; holders of Institute Chair
+   Professorships may also apply. Queries:
+   [dean.fa.office@iitb.ac.in](mailto:dean.fa.office@iitb.ac.in),
+   extension 7009/9001.
    (*Source:* [Circular No. Reg/F&SS/2024 dated
    15.01.2025](https://bighome.iitb.ac.in/index.php/s/MHscnHMFz349YHK).)
 
@@ -377,6 +395,81 @@ Final LTC claim settlement:
 Submit the claim within the [time limits](#sec-claim-time-limits). If an advance is not settled in time, it will be recovered suo-moto with penal interest @ 2% over GPF interest from the date of drawal to the date of recovery, as per rules.
 
 Tickets for LTC travel are required to be booked through authorised agents viz. M/s Balmer Lawrie & Company, M/s Ashok Travels, or IRCTC.
+
+## House Building Advance (HBA)
+
+IIT employees can take a House Building Advance under the Central
+Government House Building Advance Rules, 2017. IIT Indore, for
+example, grants it under these rules. The main provisions are:
+
+- *Eligibility:* permanent employees, and other employees with at
+  least 5 years of continuous service. If both spouses are eligible,
+  each can take it.
+- *Purpose:* building a house on your own plot (or one jointly owned
+  with your spouse), buying a plot and building on it, or buying a new
+  house or flat. It can also repay an outstanding bank home loan taken
+  for one of these purposes. In that case it is limited to the amount
+  still due, paid in one lump sum, and you submit a utilisation
+  certificate within a month.
+- *Amount:* the least of 34 months' basic pay, ₹ 25,00,000, the cost of
+  the house, or what your repaying capacity allows. For extending an
+  existing house the cap is ₹ 10,00,000. Only one advance is allowed in
+  your whole service.
+- *Cost ceiling:* the house (excluding the plot) may cost up to 139
+  times your basic pay, subject to a maximum of ₹ 1,00,00,000.
+- *Interest and repayment:* simple interest, at the rate fixed for the
+  financial year in which the advance is sanctioned (7.10% for
+  2026-27). You repay the principal first, in up to 180 monthly
+  instalments, and then the interest, in up to 60 monthly instalments.
+- *Security:* the house is mortgaged on behalf of the President of
+  India until the advance is repaid, and must be insured. Stamp duty on
+  the mortgage is not reimbursed. If you also need a bank loan for the
+  rest of the cost, declare it when applying; the No Objection
+  Certificate (NOC) for the bank's second charge comes with the HBA
+  sanction. HBA and other loans together cannot exceed the cost
+  ceiling.
+
+Ask the Administration about IIT Bombay's application procedure.
+
+*Sources:* [Compendium of HBA rules, Ministry of Housing and Urban
+Affairs, updated to 31.07.2025](https://www.staffnews.in/wp-content/uploads/2025/08/HBA-compendium.pdf)
+(OM No. I-17011/11(4)/2016-H.III dated 09.11.2017); [OM dated
+31.01.2018 on repaying bank home loans](https://facultyaffairs.iiti.ac.in/files_data/hba_files/f7e53a8ce07affabbb2b77ed1a64e5e6.pdf);
+[OM dated 13.05.2026 on the interest rate for
+2026-27](https://www.mohua.gov.in/static/uploads/2026/07/ec6f85ebd0a85230ddc1cba5905f37c5.pdf).
+
+## Employees' Co-operative Credit Society
+
+The [IIT (Mumbai) Employees Co-operative Credit
+Society](https://sites.google.com/view/creditsociety) has served
+Institute staff and faculty since 1976. It is registered under the
+Maharashtra Co-operative Societies Act, 1960, and the Director is its
+ex-officio President.
+
+- *Membership:* any permanent employee, including faculty, can become
+  a regular member. Regular members pay a minimum monthly subscription
+  of ₹ 1,000 through salary deduction, and are eligible for dividends,
+  loans and other benefits. Retired employees can become nominal
+  members to keep fixed deposits.
+- *Fixed deposits:* up to ₹ 10,00,000, at 7.8% for regular members and
+  7.3% for nominal members.
+- *Recurring deposits:* the one-year Dhansanchay scheme takes ₹ 1,000
+  to ₹ 10,000 a month (in multiples of ₹ 1,000), deducted from salary,
+  with interest compounded quarterly.
+- *Loans:* medium-term and emergency loans at 10.75%, and education
+  loans for children (school or degree courses) at 10.50%.
+- *Other benefits:* ₹ 10,000 to members on retirement, and small
+  awards for members' children who do well in board and university
+  exams.
+
+To join, take the filled application form to the Society office on
+the ground floor of the Nandan Nilekani Main Building, next to the
+Security Section. Bring copies of your PAN, Aadhaar, last salary slip
+and confirmation letter, your bank details, one photograph, and
+₹ 1,105 (initial subscription, membership fee and form fee). Contact:
+022-2576 8954, [creditsociety@iitb.ac.in](mailto:creditsociety@iitb.ac.in).
+Rates change from time to time; check the Society's website for the
+current ones.
 
 ## Time limits for claims {#sec-claim-time-limits}
 

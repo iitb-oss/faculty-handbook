@@ -155,3 +155,13 @@ Convener of the Academic Unit to Dean (R&D).
 After the proposal is approved online by the Dean (R&D), IRCC will
 issue the "Endorsement of the Institution" letter which will have to
 be submitted by the Project In-charge to the funding agency.
+
+## Institute Biosafety Committee (IBSC)
+
+Work that needs approval from the Institute Biosafety Committee is
+submitted on [Drona](https://drona.ircc.iitb.ac.in/) under "submission
+of Proposal for IBSC review", as a single PDF; no email submission is
+needed. IBSC announces the submission deadline for each round, and the
+guidelines are on Drona and the IRCC website. IBSC also holds an annual
+biosafety training for students and staff who work with biological
+samples. Queries go to the Fire and Safety Section (extension 3051).

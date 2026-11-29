@@ -68,6 +68,22 @@ qualifications and pay.
   your recommendation before it runs out. Either side can end it with
   24 hours' notice. Staff get 2 days of casual leave and 5 days of
   earned leave, pro rata, and no housing.
+- 89-day appointments are processed online on
+  [Drona](https://drona.ircc.iitb.ac.in): the PI, or staff the PI
+  delegates, submits the request under Project Staff Recruitment →
+  "Adhoc project staff appointment" and can upload the candidate's CV.
+  Committee members approve on Drona, each request gets an IRCC
+  reference number, and its status can be tracked there. A request
+  started by a Co-PI goes to the PI (the main PI, if there are several)
+  for approval. Designations and pay follow the funding agency's norms,
+  or IRCC's 2020/2024 norms where the agency sets none. See the
+  [SOP](https://rndhelp.ircc.iitb.ac.in/sites/default/files/faculty-notices-attachments/2026-07-13-110800/sop-processing-adhoc-appointment-online-drona872026.pdf).
+- IRCC's AI Assistant answers questions on project staff rules. Log in
+  at [sso.iitb.ac.in](https://sso.iitb.ac.in/), then open
+  [chatbot.ircc.iitb.ac.in](https://chatbot.ircc.iitb.ac.in/) (intranet)
+  and log in with your LDAP ID. It is trained on IRCC's [project staff
+  pages](https://rndhelp.ircc.iitb.ac.in/project-staff-related); check
+  its answers against the original documents.
 - You approve the joining form and the Head endorses it.
   New staff must finish the GC101 "Gender in the Workplace" course
   within two weeks of getting their LDAP ID. IRCC holds their salary

@@ -38,6 +38,27 @@ Licensed pets must wear their registration tag. Pets are not allowed in
 hostels, and non-residents cannot bring pets onto campus. See the full
 [policy for pet animals](https://bighome.iitb.ac.in/index.php/s/8HTPEeZs38rRdGw).
 
+If you employ domestic help (a maid, cook, driver, mali, babysitter,
+caretaker and so on) at your campus residence, register each new
+employee with the Security Section through its [online
+form](https://forms.gle/BAQQbgXsCERBgLKX7) once they start; entry
+passes are still requested by email from the employer. Request police
+verification online through the [Mumbai Police
+form](https://mumbaipolice.gov.in/ServantForm?ps_id=69). Follow these steps
+for help hired through app-based services too. If you end someone's
+employment for a serious offence, email the Security Section with the
+reason so that their entry pass can be cancelled; in serious cases a
+resident may ask for the person to be blacklisted from employment on
+campus.
+
+The mailing list campus-residents@iitb.ac.in carries Institute
+announcements for campus residents. Family members living with you
+in campus accommodation on a long-term basis can be added, including
+with external email addresses, through the Computer Centre's
+[registration form](https://forms.gle/pwas3uu1WH77EA6f7), giving their
+I-card details. For help, contact the Computer Centre helpdesk
+(extension 7677, [helpdesk@iitb.ac.in](mailto:helpdesk@iitb.ac.in)).
+
 To keep track of what is happening on campus, you can use
 **InstiApp**, built by DevCom, IIT Bombay, a student group. It is available on the web at [insti.app](https://insti.app/) and
 as an [Android
@@ -52,3 +73,11 @@ To find your way around campus, use the [IIT Bombay campus
 map](https://iitb-oss.github.io/iitbmap/). It locates buildings, hostels,
 classrooms and lab rooms, shows canteen and mess hours, gives walking and
 driving directions, and works offline.
+
+The **Staff Club** is open to faculty and staff and their families. It
+organises Holi, Dandiya and other events, and regular classes (such as
+dance) are held in its premises at the A/12 Bungalow. To join,
+fill in the [membership
+form](https://drive.google.com/file/d/1ZmAVCoEtUSNGCevv4BV9agFNtymnDBYN/view?usp=sharing)
+and send it to the Staff Club's Joint Secretary. Members receive
+announcements on the staff-club-members@iitb.ac.in mailing list.

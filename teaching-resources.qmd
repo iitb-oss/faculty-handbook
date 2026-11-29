@@ -76,8 +76,7 @@ beginning - this is often academic unit's policy; in some cases, there may not b
 The preferred mode for posting materials, assignments, grades and
 other information regarding a course is the internally hosted
 [Moodle](https://moodle.iitb.ac.in) learning platform. More guidance on
-using Moodle effectively is available [here](https://drive.google.com/drive/folders/1U6Z1m-9cR-fP9KWMIqjAWZdOXtJ_lNCf).
-
+using Moodle effectively is available [here](https://drive.google.com/drive/folders/1U6Z1m-9cR-fP9KWMIqjAWZdOXtJ_lNCf). Instructions for uploading marks are in the Moodle [marks upload cheatsheet](https://moodle.iitb.ac.in/mod/resource/view.php?id=16029), also on the Moodle Home tab. Courses from Autumn 2026 onwards are on a new Moodle server at the same URL; older courses (Autumn 2023 to Summer 2026) are at [moodle.iitb.ac.in/2025](https://moodle.iitb.ac.in/2025), linked below the login prompt. Attachments to forum announcements can be up to 20 MB, but older course settings may still cap them at 500 KB; raise the limit under Announcements → Settings → Attachments and word count → Maximum attachment size.
 Some instructors use external platforms alongside or instead of
 Moodle:
 
@@ -93,10 +92,48 @@ Moodle:
   scripts online and file regrade requests against specific
   questions, which replaces the in-person "crib" session. It also
   runs online quizzes, exams and assignments.
+- [Mulyankan](https://mulyankan.cse.iitb.ac.in/) is a grading platform
+  built at IIT Bombay (CSE) and open to all faculty. Students write on
+  paper; you and your TAs grade the scanned scripts online in parallel
+  against rubrics, and grades, regrade requests and graded copies are
+  handled on the platform. CSE runs a scanning station, with staff who
+  train TAs to scan scripts to your Google Drive. See the [user
+  manual](https://www.cse.iitb.ac.in/~swaprava/mulyankan-manual.html)
+  and [demo video](https://youtu.be/4eL6FQOXGTw).
+- [SAFE](https://safe.cse.iitb.ac.in/), also built at CSE, handles
+  attendance, objective quizzes and on-screen marking of paper-and-pen
+  exams, with rubrics, parallel grading by TAs, a complaints interface,
+  and the option to show students their marks and annotations. It is
+  integrated with ASC: click "Opt for SAFE attendance" in your ASC
+  interface and you and your students can use it within a few hours.
+  Help: [safe@cse.iitb.ac.in](mailto:safe@cse.iitb.ac.in).
 
 We also encourage you to see the [PwD awareness website](https://sites.google.com/view/iitb-pwdcell-training) to get some
 insight on how you can make the learning experience more suited for
 students who face certain disabilities.
+
+## Course registration
+
+- Registration is the student's responsibility, and a student who has
+  not registered for a course gets no grade in it. Registration, course
+  adjustment and drops follow the Senate-approved academic calendar.
+- Prerequisites and programme or course restrictions must be entered
+  by the department timetable coordinator before registration opens.
+  They cannot be waived, and no changes are allowed once registration
+  starts.
+- For courses that need instructor approval, approve or disapprove
+  requests before the last date of course adjustment; a disapproval
+  after that leaves the student unable to register for another course.
+  Waitlists cannot be run arbitrarily or after the deadline.
+- Do not send manual registration requests to the Dean (AP) office. No
+  credit waiver or extension is allowed beyond Senate norms.
+- Announce your attendance and grading policy in the first week of
+  instruction, and follow Senate norms on the weightage of the
+  end-semester exam.
+- Faculty advisors must approve or disapprove each advisee's course
+  registration on ASC by the date in the academic calendar; until they
+  do, the registration stays pending. This is not required for
+  first-year UG students, but you are encouraged to meet them too.
 
 ## Conducting examinations
 
@@ -267,7 +304,19 @@ point them to the people below.
 
 - [The Wellness Response Team (WRT) supports students in crisis at any hour. It has counsellors and plain-clothes security staff, with a psychiatrist on call. Reach it by phone or WhatsApp at +91 8356 810252 (call in an emergency) or by email at [wellness@iitb.ac.in](mailto:wellness@iitb.ac.in).]{.review}
 - [Student Wellness Centre (SWC)](http://swc.iitb.ac.in/home) offers
-  free, confidential counselling to students.
+  free, confidential counselling to students. Counsellors are in the
+  SWC office (Nandan Nilekani Main Building, 3rd floor) and Hostel 4
+  from 9:30 AM to 6:00 PM on weekdays, and in the SWC office from
+  11:00 AM to 4:00 PM on weekends. There is also a 24 × 7 helpline,
+  +91-8047136761, and 24 × 7 online counselling through [Talk to
+  Angel](https://www.talktoangel.com/iit-bombay/login) with an LDAP
+  login. A student in acute distress should go to the IIT Bombay
+  Hospital, which is open 24 × 7 (emergency numbers 022-2159-1110 and
+  +91 8291297051).
+- The Associate Dean (Student Wellness), a post created by the Board
+  of Governors in 2026, leads and coordinates the Institute's student
+  wellness programmes with the Dean (SA) and Associate Dean (SA).
+  Contact: [adean.sw@iitb.ac.in](mailto:adean.sw@iitb.ac.in).
 - [Flourishing IITB](https://www.flourishing-iitb.org/) is an
   initiative on student well-being at IIT Bombay.
 - [Saathi](https://www.saathiiitb.com/) is the LGBTQ+ resource group

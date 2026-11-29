@@ -52,6 +52,18 @@ Currently, following IT systems are available to faculty members:
     and a Project Dashboard ([my.iitb.ac.in/b/my-projects](https://my.iitb.ac.in/b/my-projects))
     showing each of your sponsored and consultancy projects with funds
     received, expenditure, blocked amount and available balance. Off campus, use the VPN.
+  - The IITB VPN uses Institute single sign-on (SSO); the old LDAP-based
+    VPN has been discontinued. Download the
+    [configuration file](https://www.cc.iitb.ac.in/authenticate/attachments/vpn/secure/CONFIG/IITBVPN.ovpn)
+    after SSO login, import it into an OpenVPN 3 client (OpenVPN 2.x
+    clients do not work), and connect with your SSO credentials. Remove
+    any older IITBVPN profile before importing a new one. Setup steps are
+    on the [VPN how-to page](https://www.cc.iitb.ac.in/page/configurevpn).
+    A session must re-authenticate after 8 hours, and your VPN IP address
+    may then change and drop open SSH sessions, so use `screen` or `tmux`
+    for long jobs. For help, contact your department system administrator
+    first, then the Computer Centre helpdesk (Monday to Friday, 9:30 AM to
+    6:00 PM).
     [Use Facility $\rightarrow$ Incident Reporting on MyIITB to report accidents, near misses, dangerous occurrences and unsafe conditions on campus. You can attach photographs and track the status of your report.]{.review}
   - [The ASC home page has a Faculty Advisor dashboard. It summarises your advisees by batch, flags those who need attention this semester, and lets you look up any advisee by roll number or name.]{.review}
   - Teaching and learning management is handled through the [Moodle open
@@ -60,6 +72,7 @@ Currently, following IT systems are available to faculty members:
 
 The following services for specific activities managed by ASC are available through LDAP login:
 
+ - [http://ams.iitb.ac.in](http://ams.iitb.ac.in) is the Application Management System, where applications and approvals (for example, project staff selection reports) are signed online. Signing works from a mobile browser.
  - [https://support.iitb.ac.in](https://support.iitb.ac.in) is the complaints ticketing portal for maintenance related services.
  - [https://surveys.iitb.ac.in](https://surveys.iitb.ac.in) is a self-service portal used for creating your own surveys and content sharing pages.
  - [https://portal.iitb.ac.in/IRBS](https://portal.iitb.ac.in/IRBS) is the interface to book classrooms and view room occupancy/availability.

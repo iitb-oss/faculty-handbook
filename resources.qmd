@@ -25,6 +25,38 @@ In addition to research projects, one may also take on [consultancy projects](co
 - *Library tools:* the Central Library provides Turnitin, Grammarly and
   Overleaf. With an Overleaf faculty licence you can add any number of
   students to your projects.
+- *Adobe Creative Cloud:* a limited number of Adobe Creative Cloud Pro
+  for HED licences can be activated with LDAP and SSO from the Computer
+  Centre website → Software → Adobe Creative Cloud Pro India for HED.
+- [*Licensed software:* the Computer Centre holds licences for Abaqus,
+  Ansys (with LS-Dyna), AutoCAD, COMSOL, Gaussian 16, IBM SPSS and Amos,
+  Intel C++/Fortran compilers, LabVIEW, Maple, Mathematica, MATLAB,
+  OriginLab, PLECS, SolidWorks, Tecplot 360, Microsoft Windows and Office,
+  Webex and Zoom. Installers and licence details are on
+  [ftp.iitb.ac.in/IITB_private](http://ftp.iitb.ac.in/ftp/IITB_private/).
+  Most use concurrent floating network (CFN) licences, so they need the
+  campus network and some packages have few seats. The Ansys and MATLAB
+  licence servers cannot be reached through the IITB VPN. For MATLAB, use
+  the campus-wide
+  [TAH portal](https://www.mathworks.com/academia/tah-portal/indian-institute-of-technology-bombay-40677001.html)
+  for an individual licence or MATLAB Online. Windows and Office volume
+  licences are downloaded after logging in with LDAP. For Gaussian, Webex
+  and Zoom, contact the Computer Centre. The software page also lists
+  FOSSEE open-source equivalents. Report problems at
+  [help-cc.iitb.ac.in](https://help-cc.iitb.ac.in/), through your
+  department system administrator first, since the Computer Centre
+  does not support the packages themselves.]{.review}
+- *Buying licensed software:* under the Institute's software
+  procurement policy for academic use, a request must involve faculty
+  from at least three departments, and the requesting departments or
+  faculty pay 50% of the cost; the other 50% may come from Institute
+  funds through the Computer Centre, subject to budget and approval.
+  The Computer Centre collects requirements for packages such as
+  COMSOL; inform your Head before you submit. For COMSOL, one CKL
+  licence supports 30 concurrent teaching users, and FNL (floating
+  network) licences are the ones for research use.
+
+*Source:* [Computer Centre software page](https://www.cc.iitb.ac.in/page/services-software).
 
 ## Publishing
 
@@ -32,6 +64,13 @@ Write the Institute's address in all publications as: Laboratory/
 Department/Centre/Unit, Indian Institute of Technology Bombay, Powai,
 Mumbai - 400076. Do not abbreviate the name to IIT Bombay or IITB, or add
 punctuation to it.
+
+The Dean (FA) office's Faculty Portal keeps your academic record up to
+date by syncing your publications from Scopus, and it uses exactly one
+Scopus Author ID per faculty member. If you have more than one Scopus
+profile, ask Scopus to merge them (this typically takes 2–4 weeks), or
+publications on the other profiles will be missed. The Central Library
+can help you find and merge profiles.
 
 From 19 September 2026, corresponding authors at IIT Bombay can publish
 open access without article processing charges in eligible Cambridge

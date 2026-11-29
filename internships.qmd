@@ -92,7 +92,9 @@ group, for example a summer intern or a student doing their degree
 project at IIT Bombay, registers through the Academic Office as an
 external project student. The student pays a fee to the Institute.
 The rules, forms and current fees are at
-<https://acad.iitb.ac.in/admissions/internship>.
+<https://acad.iitb.ac.in/admissions/internship>. Make sure every such
+student in your group follows this procedure, including submitting the
+IP Policy Agreement Form and paying the fee.
 
 ### Fees
 

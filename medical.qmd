@@ -26,10 +26,12 @@ Pharmacy. OPD registration runs from 8:00 AM to 5:40 PM.
 
 The Hospital maintains a family file for every employee, which is available in the outer office. For an outpatient (OPD) consultation, the file has to be presented at the Hospital reception, who will print out a blank prescription slip. The slip along with the file is to be taken to the doctor who you wish to consult.
 
+With the move to the digital hospital system, doctors may no longer refer to your paper medical record book during consultations. Medical transcribers summarise the book (past illnesses, surgeries, allergies, medications) into the digital record. Hand in your medical book at Room No. 29, Ground Floor, opposite the Seminar Room, IITB Hospital New Wing, Monday to Friday, 9:00 AM–12:00 noon and 1:00–4:00 PM. History that is not summarised may not be available to doctors later.
+
 ## Healthcare
 
 For regular medical officers (doctors) of the Hospital, there is no
-system of taking an appointment. For visiting specialists, one has to
+system of taking an appointment, except the specialist physicians Dr. Banumathy S. and Dr. Priya Bhate. For them, book an appointment at the Hospital counter for both new and follow-up visits, morning or afternoon. Tokens are issued 30 minutes before the OPD timing on the day of the appointment. Telephone appointments are not accepted. For visiting specialists, one has to
 take an appointment. Some of the specialists will give
 appointments only when recommended by a regular medical officer. For
 scheduling such an appointment, you have to contact the reception.
@@ -37,6 +39,8 @@ scheduling such an appointment, you have to contact the reception.
 Any medicine prescribed by the doctor on duty can be obtained from the Pharmacy attached to the Hospital. If a prescribed medicine is not available, one has to take a separate prescription for the same to purchase it from a medical shop outside the campus. The Institute reimburses the cost of medicines purchased from medical shops outside which could not be supplied from the Institute Pharmacy. Similarly, the cost of consultation, pathological or radiological investigations carried out outside the IIT Hospital on recommendation of the Institute doctors are also reimbursable. In some cases, only 80% of the cost is reimbursable. There are some fine prints to reimbursement rules (for instance, cost of spectacles or contact lenses or the cost of dental treatment in an outside clinic or hospital etc. are not reimbursable even when recommended by a medical officer of the Hospital). You can get a list of recognized hospitals and reimbursements at [https://www.iitb.ac.in/hospital/hindi/RecognisedHospitalList_tabular.html](https://www.iitb.ac.in/hospital/hindi/RecognisedHospitalList_tabular.html).
 
 In case of illnesses which require hospitalization of a specialized nature (as may be determined by the C.M.O.), a patient may be referred to one of the many hospitals in the city which are recognized by IIT Bombay. The entitlement in the hospitals (that is,  the type of room or bed that can be availed) depends on the employee's salary and it is useful to enquire about exact entitlement from the administration. While expenses in all Government Hospitals and several charitable hospitals (such as Sushrusha Hospital, Dadar and the Tata Memorial Hospital) is reimbursed 100%, the Institute only reimburses 80% of the cost in recognized Hospitals with sophisticated facilities and some specialty Hospitals[^hwebsite].
+
+For cover beyond your entitlement, the IIT Bombay Alumni Association (IITBAA) offers faculty and staff (up to 85 years of age, with an @iitb.ac.in email address) an optional group super top-up health insurance plan with Zopper and Aditya Birla Health Insurance, announced through the Dean (ACR) office. It covers claims above a deductible of ₹ 5,00,000, which your base insurance or you pay, with no pre-existing-disease declaration or medical check-up, a one-year wait for pre-existing diseases, no room-rent cap (except suites) and no co-payment. It can cover your spouse, children, parents and parents-in-law.
 
 While basic pathology is available in the Hospital, the Institute
 Hospital has an arrangement with a few specialized pathology
@@ -47,7 +51,7 @@ The Institute recognizes a few radiological centres for investigations with MRI,
 The Institute Hospital provides all major vaccinations for
 children. You are advised to retain records of such vaccinations, as such data is increasingly being required for various purposes in future. In the current times, IIT Bombay  hospital is also facilitating vaccination against COVID.
 
-The hospital has an ambulance which works 24 × 7 for transportation of patients within the campus and for transporting patients to hospitals outside when referred to by the IIT Hospital.
+The hospital has an ambulance which works 24 × 7 for transportation of patients within the campus and for transporting patients to hospitals outside when referred to by the IIT Hospital. For an ambulance on campus, call extension 7051 or 1110 between 8:00 AM and 6:00 PM, and extension 1110 only between 6:00 PM and 8:00 AM. From outside the internal exchange, the Hospital's 24 × 7 emergency numbers are 022-2159-1110 and +91 8291297051.
 
 [^hwebsite]: The hospital website http://www.iitb.ac.in/hospital/ has a link to the list of recognized hospitals. This list is updated as and when new hospitals are added and hospitals removed.
 
