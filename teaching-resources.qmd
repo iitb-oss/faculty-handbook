@@ -43,6 +43,19 @@ beginning - this is often academic unit's policy; in some cases, there may not b
       pedagogy-related projects, usually MoE-supported, like TEQIP,
       GIAN and NMEICT.
 
+      Before each semester, the Dean (Educational Outreach) invites
+      faculty to have a course recorded by CDEEP, in the CDEEP Seminar
+      Hall in KReSIT (80 seats) or in your own classroom. CDEEP takes
+      up to seven courses a semester and prefers courses it has not
+      recorded in the last three years. Write to
+      office.cdeep@iitb.ac.in to express interest. CDEEP edits the
+      lectures and uploads them to its portal during the semester,
+      where learners outside IIT Bombay can register for them on a
+      paid basis. You must complete the Content Ownership, Copyright
+      and Compliance Form before the course starts. If you want to
+      review edited lectures before upload, tell CDEEP before
+      recording begins.
+
    b. [National Programme on Technology Enhanced Learning (NPTEL)](https://nptel.ac.in/) - a nationwide
       program supported by MoE for high-quality content development
       in science/technology and dissemination through Massive Open

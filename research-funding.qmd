@@ -156,6 +156,24 @@ After the proposal is approved online by the Dean (R&D), IRCC will
 issue the "Endorsement of the Institution" letter which will have to
 be submitted by the Project In-charge to the funding agency.
 
+**Claiming funds received by wire transfer.** When a sponsor pays IRCC
+by wire transfer without enough detail to match it to a project, the
+amount appears on Drona's [unclaimed funds
+page](https://drona.ircc.iitb.ac.in/ircc/NewFac/UnclaimedFundDisplayForAll.jsp).
+Check it when you expect a payment and claim the amount there.
+
+**Extending or closing a project.** IRCC emails you when a project's
+term is ending. Act on Drona under *My Menu → Sponsored Projects*:
+
+- *Extend Duration of Project* to extend the term; enter the total
+  duration of the project, not only the added period.
+- *Revise Sponsored Project Proposal* to revise the proposal.
+- *Close Projects* to close it.
+
+Before you ask for closure, settle pending advances with the dealing
+staff and delete or cancel any open purchase requisitions, so that the
+project can be closed in SAP.
+
 ## Institute Biosafety Committee (IBSC)
 
 Work that needs approval from the Institute Biosafety Committee is

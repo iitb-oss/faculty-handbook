@@ -131,6 +131,12 @@ Item is priced below Rs. 1 lakh and a direct market purchase is used.
   details against GeM orders immediately (using the Bulk Payment
   Utility). Non-compliance can lead to suspension of the buyer ID or
   deactivation of IIT Bombay's nodal account.
+- *GeM login email:* the `@gembuyer.in` email domain is discontinued.
+  GeM accounts now use the official `@iitb.ac.in` address. If your
+  account still has a gembuyer ID, log in to GeM, open *My Account*,
+  choose *Change Email* and enter your Institute email ID. Inactive
+  gembuyer accounts that are not updated by 11 December 2026 are
+  deleted. For help, write to progress.mmd@iitb.ac.in.
 - *No brand names in specifications:* procurement documents must not
   name specific brands, makes or trade names (GFR 144(i)(b); Clause
   10(e) of the PPP-MII Order 2017 as amended on 19.07.2024).
