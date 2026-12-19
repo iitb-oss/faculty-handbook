@@ -61,6 +61,9 @@ embark on the necessary running-around, it is better to call the
 concerned office before you land up (here, to that end, is a link to
 the [Institute's telephone
 directory](https://portal.iitb.ac.in/TelephoneDirectory/)).
+[The [IIT Bombay campus map](https://iitb-oss.github.io/iitbmap/) will
+help you find each office and building, with walking and driving
+directions.]{.review}
 
 
 Immediately on joining:

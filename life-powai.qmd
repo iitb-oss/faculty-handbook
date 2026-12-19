@@ -14,6 +14,16 @@ world, amusement parks for children and adults and one of the few
 national parks inside a big city anywhere in the world (from where we
 get periodic Campus visits by leopards!).
 
+::: {.review}
+Leopards are sighted on campus from time to time, mostly on the hill
+side. Avoid walking alone at night on deserted or unlit roads, keep
+children under close supervision, and report any sighting to the
+Security Quick Response Team (QRT) on +91 98333 38989. See the
+[Living with Leopards](https://bighome.iitb.ac.in/index.php/s/F565m6Zo9XmMc77)
+note and the Security Section's
+[guideline posters](https://bighome.iitb.ac.in/index.php/s/253f8EcAogMWodx).
+:::
+
 One caveat is that traffic outside of campus may be a nightmare,
 especially during office commuting hours (and even more so during the
 very long monsoon season), so one may be well-advised to venture out
@@ -81,3 +91,74 @@ fill in the [membership
 form](https://drive.google.com/file/d/1ZmAVCoEtUSNGCevv4BV9agFNtymnDBYN/view?usp=sharing)
 and send it to the Staff Club's Joint Secretary. Members receive
 announcements on the staff-club-members@iitb.ac.in mailing list.
+
+## Eating and shopping on campus
+
+::: {.review}
+The [IIT Bombay campus map](https://iitb-oss.github.io/iitbmap/) marks
+every canteen, cafe and mess on campus, with opening hours where known.
+Some places to start with:
+
+- *LHC Food Court* (Lecture Hall Complex) and *Quantum Cafe* (Rahul
+  Bajaj Building, across from VMCC): snacks.
+- *Cafe '92*, near the Main Building: quick meals and filter coffee.
+- *Shakti Aahar Lunch Home*, in the shopping centre near Kendriya Vidyalaya: run
+  by a women's self-help group; home-style thali lunch at a low price
+  on weekdays.
+- *Gulmohar*, near the Guest House: a garden cafe on the ground level
+  and a seated restaurant upstairs, open all week.
+- *Aroma Dhaba*, near Hostel 1: dhaba-style food, open late into the
+  night.
+- *Chaayos*: one outlet near the P. C. Saxena Auditorium and one near
+  Hostel 5.
+- The *Staff Hostel mess* and the *Staff Canteen* serve regular meals.
+
+The campus shopping centre near Kendriya Vidyalaya (the "IIT Market")
+has a grocery shop, a chemist, a stationery shop, barbers, a cycle shop
+and a few low-priced eateries.
+:::
+
+## Fitness and recreation
+
+::: {.review}
+The campus has a 50 m swimming pool. Yoga, functional fitness and other
+classes run in the Students Activity Centre (SAC), which also has a
+gym reserved for staff. The Marathi Sanskrutik Mandal runs a small
+Marathi library next to the Y-point gate.
+:::
+
+## Documents and errands
+
+::: {.review}
+Your accommodation allotment letter works as proof of address for most
+of the following.
+
+- *Aadhaar:* the campus post office handles enrolment and most updates.
+  Tokens are given out early in the morning, so queue by about 7 AM.
+  The nearest Aadhaar Seva Kendra (ASK) is at Sakinaka (1 Aerocity,
+  Safed Pul); it is open on Sundays too and takes both
+  [online appointments](https://uidai.gov.in/en/ecosystem/enrolment-ecosystem/aadhaar-seva-kendra.html)
+  and walk-ins. For an online address update, colleagues report that
+  uploading the allotment letter under "Letter from Educational
+  Institute" works where "Address Certificate by Educational Institute"
+  is rejected. A family member's address can be updated through the
+  "Head of Household" option.
+- *Passport:* see the [chapter on authorizations](authorizations.qmd)
+  for the Identity Certificate and NOC that the Institute issues.
+- *Schengen visa:* applications go through VFS at Bandra Kurla Complex
+  (BKC). Each country has its own VFS page and checklist. Allow ample
+  travel time for BKC traffic, carry the appointment letter and two
+  photographs, and keep the receipt, which has the tracking number.
+  Biometrics are taken at each application. Photocopying, printing and
+  lockers are available on site.
+- *Yellow fever vaccination:* for countries that require it, the
+  [Airport Health Organisation, Mumbai](https://www.ihpoe.mohfw.gov.in/apho_mumbai.php)
+  gives the vaccine on Wednesdays and Fridays. Registration starts at
+  8 AM for a limited batch, so reach early; the fee (₹ 300 in November
+  2025) is paid online.
+- *Driving licence:* the campus falls under the Wadala RTO.
+- *Birth certificate:* the campus falls under the BMC S-Ward office in
+  Bhandup, open 10 AM to 5 PM, Monday to Friday.
+- *Voter ID:* register or update your details at
+  [voters.eci.gov.in](https://voters.eci.gov.in/).
+:::
