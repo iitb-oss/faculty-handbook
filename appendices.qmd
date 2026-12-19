@@ -19,7 +19,6 @@ The contract or the lease agreement is drawn with IIT Bombay as the party and th
 
 The Institute has rules and regulations regarding allotment and entitlement of housing to faculty and staff of the Institute. The details of these can be found on the Dean IPS website. The off-campus housing is treated as transit accommodation provided by IIT Bombay. Thus, availing the off-campus housing does not affect the entitlement or the seniority of the faculty within the ambit of the defined rules. The rented premises may have to vacated due to several reasons with the happy one being on-campus accommodation.
 
-::: {.review}
 Estate agents tend to show flats in their own preferred areas, so ask
 for specific localities. Colleagues' experience of the usual ones:
 
@@ -35,7 +34,6 @@ for specific localities. Colleagues' experience of the usual ones:
 
 Badly built or maintained flats in Mumbai can have seepage that only
 shows in the monsoon, so check walls and ceilings carefully.
-:::
 
 ### Staff Hostel
 
@@ -139,11 +137,9 @@ Day Care (FD/AS)      18 months to 12 years   Children are exposed to
 
 Some more details about Shishu Vihar may be found [here](https://www.facebook.com/pg/Sishu-Vihar-441328895915841/about/).
 
-::: {.review}
 Shishu Vihar also offers after-hours care from 6:15 PM to 7:45 PM for an
 extra fee of about ₹ 3,000 per month; register through its
 [after-hours form](https://forms.gle/B3ayVH8Kx3cPPaAa8). New admissions
 go through a waiting list and depend on seats being available. See the
 Institute's [day care page](https://www.iitb.ac.in/resources/day-care)
 for details.
-:::

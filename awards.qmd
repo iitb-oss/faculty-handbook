@@ -112,7 +112,6 @@ Emeritus.
 
 ## S. L. Mehndiratta Award for Breakthrough Research
 
-::: {.review}
 Endowed by Prof. S. L. Mehndiratta, a former faculty member, this award
 recognises breakthrough research in science, engineering and technology
 that shows high impact, high efficiency, broad societal outreach or
@@ -123,7 +122,6 @@ community. A search-cum-selection committee chaired by the Director,
 with external experts, selects the awardee. The Dean (R&D) calls for
 nominations in December; the guidelines and nomination format are on the
 [IRCC notice](https://rndhelp.ircc.iitb.ac.in/ircc-notifications/faculty-notices/2026-12-02-084700/prof-s-l-mehndiratta-award-breakthrough-research-2026).
-:::
 
 ## Other awards
 Other IRCC awards include the Dr. P.K. Patwardhan Technology Development awards and the Prof. Krithi Ramamritham Award for creative research. More details and the procedure to apply for these awards is available on the [IRCC Awards webpage](https://rnd.iitb.ac.in/awards).

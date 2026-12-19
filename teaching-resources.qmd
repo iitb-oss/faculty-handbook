@@ -85,13 +85,13 @@ beginning - this is often academic unit's policy; in some cases, there may not b
    is active and functioning. Several institute courses as well as workshops
    are held every semester. Faculty who are interested can get more
    [details here](http://www.ppcclt.iitb.ac.in/collaborative-learning-and-research-laboratory/).
-   [The classroom (CLRL) is Room 107 in the DESE-ESED building and
+   The classroom (CLRL) is Room 107 in the DESE-ESED building and
    seats 45; it suits group activities and programming-type courses.
    Before each semester PPCCLT circulates a form to request it for a
    course, with preference to faculty who have not used it before. If
    it cannot take your course, PPCCLT passes the request to the
    Institute timetable coordinator for a suitable room in the Lecture
-   Hall Complex. Queries: office.ppcclt@iitb.ac.in.]{.review}
+   Hall Complex. Queries: office.ppcclt@iitb.ac.in.
 
 The preferred mode for posting materials, assignments, grades and
 other information regarding a course is the internally hosted

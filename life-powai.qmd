@@ -14,7 +14,6 @@ world, amusement parks for children and adults and one of the few
 national parks inside a big city anywhere in the world (from where we
 get periodic Campus visits by leopards!).
 
-::: {.review}
 Leopards are sighted on campus from time to time, mostly on the hill
 side. Avoid walking alone at night on deserted or unlit roads, keep
 children under close supervision, and report any sighting to the
@@ -22,7 +21,6 @@ Security Quick Response Team (QRT) on +91 98333 38989. See the
 [Living with Leopards](https://bighome.iitb.ac.in/index.php/s/F565m6Zo9XmMc77)
 note and the Security Section's
 [guideline posters](https://bighome.iitb.ac.in/index.php/s/253f8EcAogMWodx).
-:::
 
 One caveat is that traffic outside of campus may be a nightmare,
 especially during office commuting hours (and even more so during the
@@ -94,7 +92,6 @@ announcements on the staff-club-members@iitb.ac.in mailing list.
 
 ## Eating and shopping on campus
 
-::: {.review}
 The [IIT Bombay campus map](https://iitb-oss.github.io/iitbmap/) marks
 every canteen, cafe and mess on campus, with opening hours where known.
 Some places to start with:
@@ -116,20 +113,16 @@ Some places to start with:
 The campus shopping centre near Kendriya Vidyalaya (the "IIT Market")
 has a grocery shop, a chemist, a stationery shop, barbers, a cycle shop
 and a few low-priced eateries.
-:::
 
 ## Fitness and recreation
 
-::: {.review}
 The campus has a 50 m swimming pool. Yoga, functional fitness and other
 classes run in the Students Activity Centre (SAC), which also has a
 gym reserved for staff. The Marathi Sanskrutik Mandal runs a small
 Marathi library next to the Y-point gate.
-:::
 
 ## Documents and errands
 
-::: {.review}
 Your accommodation allotment letter works as proof of address for most
 of the following.
 
@@ -161,4 +154,3 @@ of the following.
   Bhandup, open 10 AM to 5 PM, Monday to Friday.
 - *Voter ID:* register or update your details at
   [voters.eci.gov.in](https://voters.eci.gov.in/).
-:::
