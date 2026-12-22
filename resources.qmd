@@ -28,7 +28,7 @@ In addition to research projects, one may also take on [consultancy projects](co
 - *Adobe Creative Cloud:* a limited number of Adobe Creative Cloud Pro
   for HED licences can be activated with LDAP and SSO from the Computer
   Centre website → Software → Adobe Creative Cloud Pro India for HED.
-- [*Licensed software:* the Computer Centre holds licences for Abaqus,
+- *Licensed software:* the Computer Centre holds licences for Abaqus,
   Ansys (with LS-Dyna), AutoCAD, COMSOL, Gaussian 16, IBM SPSS and Amos,
   Intel C++/Fortran compilers, LabVIEW, Maple, Mathematica, MATLAB,
   OriginLab, PLECS, SolidWorks, Tecplot 360, Microsoft Windows and Office,
@@ -45,7 +45,7 @@ In addition to research projects, one may also take on [consultancy projects](co
   FOSSEE open-source equivalents. Report problems at
   [help-cc.iitb.ac.in](https://help-cc.iitb.ac.in/), through your
   department system administrator first, since the Computer Centre
-  does not support the packages themselves.]{.review}
+  does not support the packages themselves.
 - *Buying licensed software:* under the Institute's software
   procurement policy for academic use, a request must involve faculty
   from at least three departments, and the requesting departments or
@@ -81,4 +81,4 @@ Under One Nation One Subscription (ONOS), authors can apply for support
 with article processing charges in listed journals through the [ONOS
 portal](https://www.onos.gov.in/apc-support). Use your @iitb.ac.in email
 address and your correct affiliation.
-[The list of eligible journals now covers the top 10% of journals in each subject category (946 journals); see the [ONOS APC titles list](https://www.onos.gov.in/APCTitles). Queries go to [apcsupport@onos.gov.in](mailto:apcsupport@onos.gov.in).]{.review}
+The list of eligible journals now covers the top 10% of journals in each subject category (946 journals); see the [ONOS APC titles list](https://www.onos.gov.in/APCTitles). Queries go to [apcsupport@onos.gov.in](mailto:apcsupport@onos.gov.in).

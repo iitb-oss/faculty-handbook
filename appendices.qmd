@@ -35,6 +35,28 @@ for specific localities. Colleagues' experience of the usual ones:
 Badly built or maintained flats in Mumbai can have seepage that only
 shows in the monsoon, so check walls and ceilings carefully.
 
+### Renting privately: postdocs and project staff {#sec:privaterent}
+
+The Institute does not provide housing to post-doctoral fellows or
+project staff, and it does not lease flats for them, so they rent
+privately in the localities described above. Most flats near campus are
+let through brokers (estate agents). Two costs come on top of the rent:
+
+- *Brokerage:* usually one month's rent, paid to the broker once.
+- *Security deposit:* about two months' rent, paid to the owner and
+  returned when you vacate.
+
+With the first month's rent paid in advance, budget about four times
+the monthly rent for moving in. If you are hosting a new postdoc or
+project staff member, tell them this before they arrive, since the
+first salary comes only at the end of the first month.
+
+Some suggestive options, including broker contacts, are available in
+[this document](https://docs.google.com/document/d/1Szh9zOB0pDjEP7SpEs-z6ZbL7IPqLFkG9upR6LnxCrg/edit)
+(requires IITB SSO login). It is informally maintained and is not an
+Institute endorsement; feel free to suggest changes by commenting on
+it.
+
 ### Staff Hostel
 
 The Staff Hostel at IIT Bombay provides temporary accommodation for

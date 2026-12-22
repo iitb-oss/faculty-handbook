@@ -70,7 +70,9 @@ qualifications and pay.
   the project ends if that comes first, and extend the appointment on
   your recommendation before it runs out. Either side can end it with
   24 hours' notice. Staff get 2 days of casual leave and 5 days of
-  earned leave, pro rata, and no housing.
+  earned leave, pro rata, and no housing; see
+  [renting privately](#sec:privaterent) for what to budget when
+  moving in.
 - 89-day appointments are processed online on
   [Drona](https://drona.ircc.iitb.ac.in): the PI, or staff the PI
   delegates, submits the request under Project Staff Recruitment →
