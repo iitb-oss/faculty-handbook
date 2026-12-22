@@ -1,45 +1,47 @@
 ---
-description: "The IIT Bombay Faculty Handbook is a comprehensive reference guide for faculty members covering joining procedures, academic policies, research support, financial rules, leave, and life on the Powai campus."
+description: "The IIT Bombay Faculty Handbook: joining, teaching, research funding, pay, leave, promotion, retirement and life on the Powai campus, with the circulars behind each rule."
 keywords: "IIT Bombay, Faculty Handbook, IITB, faculty guide, academic policies, IIT faculty"
 ---
 
 # Faculty Handbook
 
-Welcome to the IIT Bombay Faculty Handbook - your comprehensive guide to academic life at one of India's premier technological institutes.
+This handbook collects the rules, procedures and practical know-how
+that faculty members at IIT Bombay need, from the day they join to the
+day they retire. Faculty members maintain it with support from the Dean
+(Faculty Affairs) Office.
 
-## About This Handbook
+## Start here
 
-The Faculty Handbook consolidates essential information that faculty members need throughout their careers at IIT Bombay. This handbook serves as a practical reference for navigating the institute's policies, procedures, and opportunities.
+- **New to IIT Bombay:** [when you join](joining.qmd), the
+  [ERP and employee portal](erp-sap.qmd), [medical facilities](medical.qmd)
+  and [life in Powai](life-powai.qmd).
+- **Teaching:** [academic rules](academic-rules.qmd) and
+  [resources for teaching](teaching-resources.qmd).
+- **Research:** [funding](research-funding.qmd),
+  [procurement](procurement.qmd), [postdocs](postdocs.qmd) and
+  [conferences](conferences.qmd).
+- **Pay and leave:** [salary and allowances](salary-allowances.qmd),
+  [CPDA](cpda.qmd) and [leave and vacation](leave-vacation.qmd).
+- **Career:** [assessment and promotion](assessment-promotion.qmd),
+  [awards](awards.qmd) and [retirement](retirement.qmd).
 
-## Who Should Use This Handbook
+::: {.content-visible when-format="html"}
+The sidebar lists every chapter, and the search box finds a topic
+faster than browsing.
+:::
 
-This handbook is particularly valuable for:
+## Before you rely on it
 
-- New faculty members joining the institute
-- Existing faculty seeking information about policies and procedures
-- Faculty considering career advancement opportunities
-- Anyone looking to understand the institute's expectations and support systems
+Rules and rates change. Most sections cite the circular or office order
+they come from; where the handbook and a circular differ, the circular
+holds.
 
-## What You'll Find Here
+::: {.content-visible when-format="html"}
+Each chapter shows when it was last updated at the bottom of the page.
+A PDF of the whole handbook is available from the download button.
+:::
 
-The handbook covers a wide range of topics including:
-
-- Institute structure and governance
-- Joining procedures and settling in
-- Academic rules and teaching resources
-- Research funding and support
-- Assessment and promotion policies
-- Financial rules and benefits
-- Leave policies and medical facilities
-- Life in and around the campus
-
-## Using This Handbook
-
-Each section is designed to be self-contained while cross-referencing related topics. Whether you're looking for specific information or reading cover to cover, this handbook aims to be your trusted companion throughout your journey at IIT Bombay.
-
----
-
-*This handbook is regularly updated to reflect changes in institute policies and procedures. For the most current information, please refer to official institute communications and policy documents.*
+## Report an error
 
 To report an error or suggest an addition, [open an issue on
 GitHub](https://github.com/iitb-oss/faculty-handbook/issues) or email

@@ -16,7 +16,8 @@ Administration section of the Institute.
 
 ## Applying for leave
 
-- Apply for all leave on the EP interface and get it sanctioned in
+- Apply for all leave on the [EP interface](https://ep.iitb.ac.in/) and
+  get it sanctioned in
   advance. In unforeseen circumstances you can apply on EP afterwards;
   it is good practice to keep your Head or at least one colleague
   informed.

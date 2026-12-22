@@ -10,6 +10,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # full history, for per-chapter last-updated dates
 
       - name: Set up Quarto
         uses: quarto-dev/quarto-cli-action@v2

@@ -6,6 +6,7 @@ project:
     - robots.txt
     - iitb-og-card.png
     - google7de73c713dfe669a.html
+  pre-render: set-date.py
   post-render: seo-postrender.py
 
 website:
@@ -16,8 +17,8 @@ website:
 book:
   title: "IIT Bombay Faculty Handbook"
   author: "IIT Bombay"
-  date: "October 2026"
-  description: "The official IIT Bombay Faculty Handbook — a comprehensive guide covering joining procedures, academic rules, research funding, salary, leave, promotion, retirement, and life at the Powai campus."
+  date-format: "D MMMM YYYY"
+  description: "The IIT Bombay Faculty Handbook: joining, teaching, research funding, pay, leave, promotion, retirement and life on the Powai campus, with the circulars behind each rule."
   site-url: "https://iitb-oss.github.io/faculty-handbook"
   repo-url: "https://github.com/iitb-oss/faculty-handbook"
   repo-actions: [issue]
@@ -81,6 +82,12 @@ book:
         - retirement.qmd
     - appendices.qmd
     - epilogue.qmd
+
+metadata-files:
+  - _date.yml
+
+language:
+  title-block-published: "Last edited"
 
 format:
   html:
