@@ -1,5 +1,5 @@
 ---
-description: "Teaching and research resources available to IIT Bombay faculty — libraries, computing facilities, labs, and support services."
+description: "Teaching and research resources available to IIT Bombay faculty: libraries, computing facilities, labs, and support services."
 keywords: "IITB resources, IIT Bombay library, computing facilities, research labs, faculty support"
 ---
 

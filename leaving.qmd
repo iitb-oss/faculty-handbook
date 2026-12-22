@@ -1,5 +1,5 @@
 ---
-description: "Procedures for faculty leaving IIT Bombay — resignation, no-dues, exit formalities, and service records."
+description: "Procedures for faculty leaving IIT Bombay: resignation, no-dues, exit formalities, and service records."
 keywords: "IITB faculty resignation, leaving IIT Bombay, no-dues certificate, exit formalities"
 ---
 

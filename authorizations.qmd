@@ -1,5 +1,5 @@
 ---
-description: "How to obtain authorizations and certificates at IIT Bombay — NOC, bonafide certificates, employment verification, and official permissions."
+description: "How to obtain authorizations and certificates at IIT Bombay: NOC, bonafide certificates, employment verification, and official permissions."
 keywords: "IITB NOC, IIT Bombay certificate, bonafide certificate, employment verification, official authorizations"
 ---
 

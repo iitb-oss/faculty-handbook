@@ -1,5 +1,5 @@
 ---
-description: "Rules and procedures for faculty consultancy at IIT Bombay — approval process, revenue sharing, and conflict of interest guidelines."
+description: "Rules and procedures for faculty consultancy at IIT Bombay: approval process, revenue sharing, and conflict of interest guidelines."
 keywords: "IITB consultancy, faculty consulting IIT Bombay, industry consultancy rules, revenue sharing"
 ---
 

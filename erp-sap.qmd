@@ -1,5 +1,5 @@
 ---
-description: "Guide to ERP-SAP activities at IIT Bombay — payroll, leave management, travel claims, and administrative workflows."
+description: "Guide to ERP-SAP activities at IIT Bombay: payroll, leave management, travel claims, and administrative workflows."
 keywords: "IITB ERP SAP, IIT Bombay payroll system, travel claims, leave management SAP"
 ---
 

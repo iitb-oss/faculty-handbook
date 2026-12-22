@@ -6,28 +6,26 @@ keywords: "IIT Bombay, Faculty Handbook, IITB, faculty guide, academic policies,
 # Faculty Handbook
 
 This handbook collects the rules, procedures and practical know-how
-that faculty members at IIT Bombay need, from the day they join to the
-day they retire. Faculty members maintain it with support from the Dean
+that faculty members at IIT Bombay need. Faculty members maintain it with support from the Dean
 (Faculty Affairs) Office.
 
 ## Start here
 
-- **New to IIT Bombay:** [when you join](joining.qmd), the
+- New to IIT Bombay: [when you join](joining.qmd), the
   [ERP and employee portal](erp-sap.qmd), [medical facilities](medical.qmd)
   and [life in Powai](life-powai.qmd).
-- **Teaching:** [academic rules](academic-rules.qmd) and
+- Teaching: [academic rules](academic-rules.qmd) and
   [resources for teaching](teaching-resources.qmd).
-- **Research:** [funding](research-funding.qmd),
+- Research: [funding](research-funding.qmd),
   [procurement](procurement.qmd), [postdocs](postdocs.qmd) and
   [conferences](conferences.qmd).
-- **Pay and leave:** [salary and allowances](salary-allowances.qmd),
+- Pay and leave: [salary and allowances](salary-allowances.qmd),
   [CPDA](cpda.qmd) and [leave and vacation](leave-vacation.qmd).
-- **Career:** [assessment and promotion](assessment-promotion.qmd),
+- Career: [assessment and promotion](assessment-promotion.qmd),
   [awards](awards.qmd) and [retirement](retirement.qmd).
 
 ::: {.content-visible when-format="html"}
-The sidebar lists every chapter, and the search box finds a topic
-faster than browsing.
+The sidebar lists every chapter. Search is faster than browsing.
 :::
 
 ## Before you rely on it
@@ -37,8 +35,8 @@ they come from; where the handbook and a circular differ, the circular
 holds.
 
 ::: {.content-visible when-format="html"}
-Each chapter shows when it was last updated at the bottom of the page.
-A PDF of the whole handbook is available from the download button.
+The bottom of each chapter shows when it last changed. Use the download
+button for a PDF of the whole handbook.
 :::
 
 ## Report an error

@@ -1,5 +1,5 @@
 ---
-description: "Procurement guidelines for IIT Bombay faculty — purchasing goods and services under GFR norms, tender procedures, and financial limits."
+description: "Procurement guidelines for IIT Bombay faculty: purchasing goods and services under GFR norms, tender procedures, and financial limits."
 keywords: "IITB procurement, IIT Bombay purchase, GFR procurement, tender, lab equipment purchase"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: "Salary structure and allowances for IIT Bombay faculty — pay scale, HRA, DA, transport allowance, and academic-grade pay."
+description: "Salary structure and allowances for IIT Bombay faculty: pay scale, HRA, DA, transport allowance, and academic-grade pay."
 keywords: "IITB faculty salary, IIT Bombay pay scale, HRA, dearness allowance, academic grade pay"
 ---
 

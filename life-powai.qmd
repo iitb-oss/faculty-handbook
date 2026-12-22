@@ -1,5 +1,5 @@
 ---
-description: "Life on and around the IIT Bombay Powai campus — housing, schools, transport, recreation, and community life."
+description: "Life on and around the IIT Bombay Powai campus: housing, schools, transport, recreation, and community life."
 keywords: "IIT Bombay Powai campus life, IITB housing, campus facilities, Powai amenities"
 ---
 
@@ -14,7 +14,7 @@ world, amusement parks for children and adults and one of the few
 national parks inside a big city anywhere in the world (from where we
 get periodic Campus visits by leopards!).
 
-Leopards are sighted on campus from time to time, mostly on the hill
+Leopards come onto campus from time to time, mostly on the hill
 side. Avoid walking alone at night on deserted or unlit roads, keep
 children under close supervision, and report any sighting to the
 Security Quick Response Team (QRT) on +91 98333 38989. See the
@@ -93,8 +93,8 @@ announcements on the staff-club-members@iitb.ac.in mailing list.
 ## Eating and shopping on campus
 
 The [IIT Bombay campus map](https://iitb-oss.github.io/iitbmap/) marks
-every canteen, cafe and mess on campus, with opening hours where known.
-Some places to start with:
+the canteens, cafes and messes on campus, with opening hours where
+known. Some places to start with:
 
 - *LHC Food Court* (Lecture Hall Complex) and *Quantum Cafe* (Rahul
   Bajaj Building, across from VMCC): snacks.
@@ -108,7 +108,7 @@ Some places to start with:
   night.
 - *Chaayos*: one outlet near the P. C. Saxena Auditorium and one near
   Hostel 5.
-- The *Staff Hostel mess* and the *Staff Canteen* serve regular meals.
+- The *Staff Hostel mess* and the *Staff Canteen* serve full meals.
 
 The campus shopping centre near Kendriya Vidyalaya (the "IIT Market")
 has a grocery shop, a chemist, a stationery shop, barbers, a cycle shop
@@ -124,31 +124,31 @@ Marathi library next to the Y-point gate.
 ## Documents and errands
 
 Your accommodation allotment letter works as proof of address for most
-of the following.
+of these.
 
 - *Aadhaar:* the campus post office handles enrolment and most updates.
-  Tokens are given out early in the morning, so queue by about 7 AM.
+  It gives out tokens early in the morning, so queue by about 7 AM.
   The nearest Aadhaar Seva Kendra (ASK) is at Sakinaka (1 Aerocity,
   Safed Pul); it is open on Sundays too and takes both
   [online appointments](https://uidai.gov.in/en/ecosystem/enrolment-ecosystem/aadhaar-seva-kendra.html)
   and walk-ins. For an online address update, colleagues report that
   uploading the allotment letter under "Letter from Educational
   Institute" works where "Address Certificate by Educational Institute"
-  is rejected. A family member's address can be updated through the
+  is rejected. You can update a family member's address through the
   "Head of Household" option.
 - *Passport:* see the [chapter on authorizations](authorizations.qmd)
   for the Identity Certificate and NOC that the Institute issues.
-- *Schengen visa:* applications go through VFS at Bandra Kurla Complex
-  (BKC). Each country has its own VFS page and checklist. Allow ample
-  travel time for BKC traffic, carry the appointment letter and two
-  photographs, and keep the receipt, which has the tracking number.
-  Biometrics are taken at each application. Photocopying, printing and
-  lockers are available on site.
+- *Schengen visa:* you apply through VFS at Bandra Kurla Complex (BKC),
+  and each country has its own VFS page and checklist. BKC traffic is
+  slow, so leave early. Carry the appointment letter and two
+  photographs; VFS takes biometrics at every application, whatever the
+  five-year rule says. Keep the receipt, which has the tracking number.
+  If you forget something, you can photocopy and print on site.
 - *Yellow fever vaccination:* for countries that require it, the
   [Airport Health Organisation, Mumbai](https://www.ihpoe.mohfw.gov.in/apho_mumbai.php)
   gives the vaccine on Wednesdays and Fridays. Registration starts at
-  8 AM for a limited batch, so reach early; the fee (₹ 300 in November
-  2025) is paid online.
+  8 AM for a limited batch, so reach early. You pay the fee (₹ 300 in
+  November 2025) online.
 - *Driving licence:* the campus falls under the Wadala RTO.
 - *Birth certificate:* the campus falls under the BMC S-Ward office in
   Bhandup, open 10 AM to 5 PM, Monday to Friday.

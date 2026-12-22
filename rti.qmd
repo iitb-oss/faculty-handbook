@@ -1,5 +1,5 @@
 ---
-description: "Right to Information (RTI) Act obligations for IIT Bombay faculty — responding to RTI queries and transparency requirements."
+description: "Right to Information (RTI) Act obligations for IIT Bombay faculty: responding to RTI queries and transparency requirements."
 keywords: "RTI IIT Bombay, Right to Information, IITB transparency, RTI obligations faculty"
 ---
 

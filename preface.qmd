@@ -1,5 +1,5 @@
 ---
-description: "Preface to the IIT Bombay Faculty Handbook — message from the Dean of Faculty Affairs and acknowledgements."
+description: "Preface to the IIT Bombay Faculty Handbook: message from the Dean of Faculty Affairs and acknowledgements."
 keywords: "IIT Bombay Faculty Handbook preface, Dean Faculty Affairs, IITB handbook introduction"
 ---
 

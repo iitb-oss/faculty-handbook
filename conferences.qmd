@@ -1,5 +1,5 @@
 ---
-description: "Guidelines for conducting conferences, seminars, and workshops at IIT Bombay — approval, funding, and administrative support."
+description: "Guidelines for conducting conferences, seminars, and workshops at IIT Bombay: approval, funding, and administrative support."
 keywords: "IITB conference, IIT Bombay seminar, workshop organisation, academic event funding"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: "Step-by-step guide for new faculty joining IIT Bombay — offer letters, appointment formalities, housing, bank accounts, and settling in."
+description: "Step-by-step guide for new faculty joining IIT Bombay: offer letters, appointment formalities, housing, bank accounts, and settling in."
 keywords: "IIT Bombay joining, new faculty IITB, appointment formalities, campus housing, faculty onboarding"
 ---
 
@@ -61,9 +61,8 @@ embark on the necessary running-around, it is better to call the
 concerned office before you land up (here, to that end, is a link to
 the [Institute's telephone
 directory](https://portal.iitb.ac.in/TelephoneDirectory/)).
-The [IIT Bombay campus map](https://iitb-oss.github.io/iitbmap/) will
-help you find each office and building, with walking and driving
-directions.
+The [IIT Bombay campus map](https://iitb-oss.github.io/iitbmap/) shows
+each office and building and gives walking and driving directions.
 
 
 Immediately on joining:

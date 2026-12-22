@@ -1,5 +1,5 @@
 ---
-description: "Leave and vacation policy for IIT Bombay faculty — earned leave, medical leave, maternity/paternity leave, sabbatical, and vacation entitlements."
+description: "Leave and vacation policy for IIT Bombay faculty: earned leave, medical leave, maternity/paternity leave, sabbatical, and vacation entitlements."
 keywords: "IITB leave policy, IIT Bombay vacation, sabbatical leave, maternity leave, earned leave faculty"
 ---
 
@@ -61,7 +61,7 @@ Vacation is available only to the faculty members of the Institute.
 1. A faculty member is entitled to 60 days of vacation during the year. The year for the purpose of vacation is the academic year, that is,  from 1 July to 30 June of the following year. A faculty member joining the Institute any time during the first semester (July-November) is eligible for full vacation while those joining in the second semester (January-April) will be entitled to 30 days of vacation in the year of joining.
 2. The conventional vacation period comprises the months of May, June and December. However, the Institute announces the exact dates every year depending on its academic schedule.
 3. No separate application is made for availing vacation. Each faculty member has to provide his/her vacation plans by filling up the appropriate section on the ERP leave form online at [https://ep.iitb.ac.in/irj/portal](https://ep.iitb.ac.in/irj/portal).
-4. There is no minimum duration requirement for availing vacation — the earlier condition that vacation must be taken for not less than 10 days at a time stands repealed with effect from Summer Vacation 2026.
+4. There is no minimum duration requirement for availing vacation; the earlier condition that vacation must be taken for not less than 10 days at a time stands repealed with effect from Summer Vacation 2026.
    Faculty teaching first-year undergraduate courses may avail vacation only after approval from the appropriate authority, subject to submission of grades and completing pending academic responsibilities. Faculty whose annual increment falls due on 1 July must not be on leave on that date (other than casual leave, or a restricted holiday not combined with any other leave); otherwise the increment takes effect from the date of rejoining. (*Source:* Circular No. F&SS/VACATION/2026 dated 16.03.2026.)
 
    Winter vacation 2026 runs from 29 November 2026 to 28 December 2026. Winter and summer vacation together in 2026-27 cannot exceed 60 days. Faculty whose annual increment falls due on 1 January 2027 must not be on leave that day, other than casual leave or a restricted holiday not combined with other leave; otherwise the increment takes effect from the date of rejoining. (*Source:* Circular No. F&SS/VACATION/2026 dated 21.10.2026.)

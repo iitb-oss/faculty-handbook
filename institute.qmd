@@ -1,5 +1,5 @@
 ---
-description: "History and governance of IIT Bombay — Senate, Board of Governors, Director, Deans, and campus administrative structure."
+description: "History and governance of IIT Bombay: Senate, Board of Governors, Director, Deans, and campus administrative structure."
 keywords: "IIT Bombay history, IITB governance, Senate, Board of Governors, Director IITB, Dean Faculty Affairs"
 ---
 

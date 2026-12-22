@@ -1,5 +1,5 @@
 ---
-description: "Resources and support for teaching at IIT Bombay — Moodle, lecture capture, teaching assistants, and pedagogy support."
+description: "Resources and support for teaching at IIT Bombay: Moodle, lecture capture, teaching assistants, and pedagogy support."
 keywords: "IITB teaching resources, Moodle IITB, lecture capture, teaching assistants, pedagogy"
 ---
 
@@ -88,7 +88,7 @@ beginning - this is often academic unit's policy; in some cases, there may not b
    The classroom (CLRL) is Room 107 in the DESE-ESED building and
    seats 45; it suits group activities and programming-type courses.
    Before each semester PPCCLT circulates a form to request it for a
-   course, with preference to faculty who have not used it before. If
+   course and gives preference to faculty who have not used it before. If
    it cannot take your course, PPCCLT passes the request to the
    Institute timetable coordinator for a suitable room in the Lecture
    Hall Complex. Queries: office.ppcclt@iitb.ac.in.

@@ -1,5 +1,5 @@
 ---
-description: "Process for lab space allotment at IIT Bombay — how to apply, allocation norms, and managing laboratory facilities."
+description: "Process for lab space allotment at IIT Bombay: how to apply, allocation norms, and managing laboratory facilities."
 keywords: "IITB lab space, IIT Bombay laboratory allotment, research space allocation"
 ---
 

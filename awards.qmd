@@ -1,5 +1,5 @@
 ---
-description: "Faculty awards and recognition at IIT Bombay — teaching excellence awards, research awards, and national honours."
+description: "Faculty awards and recognition at IIT Bombay: teaching excellence awards, research awards, and national honours."
 keywords: "IITB faculty awards, IIT Bombay research award, teaching excellence award, national honours faculty"
 ---
 
@@ -112,14 +112,14 @@ Emeritus.
 
 ## S. L. Mehndiratta Award for Breakthrough Research
 
-Endowed by Prof. S. L. Mehndiratta, a former faculty member, this award
-recognises breakthrough research in science, engineering and technology
-that shows high impact, high efficiency, broad societal outreach or
-exceptional cost-effectiveness. Faculty of any department are eligible.
-The award carries a citation and ₹ 2.5 lakhs and is conferred on
-Foundation Day (10 March); the awardee gives a talk to the Institute
-community. A search-cum-selection committee chaired by the Director,
-with external experts, selects the awardee. The Dean (R&D) calls for
+Prof. S. L. Mehndiratta, a former faculty member, endowed this award
+for breakthrough research in science, engineering and technology. The
+call asks for work with high impact, high efficiency, broad societal
+outreach or exceptional cost-effectiveness. Faculty of any department
+are eligible. The awardee receives a citation and ₹ 2.5 lakhs on
+Foundation Day (10 March) and gives a talk to the Institute community.
+A search-cum-selection committee chaired by the Director, with external
+experts, selects the awardee. The Dean (R&D) calls for
 nominations in December; the guidelines and nomination format are on the
 [IRCC notice](https://rndhelp.ircc.iitb.ac.in/ircc-notifications/faculty-notices/2026-12-02-084700/prof-s-l-mehndiratta-award-breakthrough-research-2026).
 

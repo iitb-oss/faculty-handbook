@@ -1,5 +1,5 @@
 ---
-description: "IIT Bombay's expectations from faculty — teaching responsibilities, research output, student mentorship, and institutional service."
+description: "IIT Bombay's expectations from faculty: teaching responsibilities, research output, student mentorship, and institutional service."
 keywords: "IITB faculty expectations, teaching load, research responsibilities, institutional service"
 ---
 
