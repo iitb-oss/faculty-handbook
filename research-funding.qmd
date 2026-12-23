@@ -156,6 +156,10 @@ After the proposal is approved online by the Dean (R&D), IRCC will
 issue the "Endorsement of the Institution" letter which will have to
 be submitted by the Project In-charge to the funding agency.
 
+[**GST in the budget.** Purchases from exempt research grants get no input
+tax credit, so budget for equipment and consumables with GST included. See
+[GST and input tax credit](procurement.qmd#sec:gst-itc).]{.review}
+
 **Claiming funds received by wire transfer.** When a sponsor pays IRCC
 by wire transfer without enough detail to match it to a project, the
 amount appears on Drona's [unclaimed funds

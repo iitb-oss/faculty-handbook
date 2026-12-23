@@ -72,6 +72,8 @@ Software](https://my.iitb.ac.in/b/vendor-payment) on MyIITB ([instruction
 manual](https://docs.google.com/document/d/1RoTjOAZGgM1ZabtDOrDGv5HFrqoQ3U8mVW_bVLCcbEA/edit?usp=sharing)).
 Scan and upload the invoices; IRCC accepts no hard copies. Submit bills to the Department Store, and keep the bills and
 supporting documents for 10 years.
+[On projects that charge GST, paying the vendor through IRCC also lets the
+Institute claim [input tax credit](#sec:gst-itc).]{.review}
 
 The sections below apply to routine (non-research) purchases.
 
@@ -146,6 +148,70 @@ Item is priced below Rs. 1 lakh and a direct market purchase is used.
   holds the justification and appears on the GFR printout.
 - *Devices for professional use from donation projects (Dean (ACR)):*
   attach a scanned, signed "Undertaking" to the PR in ERP.
+
+::: {.review}
+## GST and input tax credit on project purchases {#sec:gst-itc}
+
+Most equipment and many consumables carry 18% GST. Whether that GST is a
+real cost depends on how the project is funded.
+
+**What input tax credit (ITC) is.** An organisation registered for GST
+can subtract the GST it paid on purchases from the GST it collected on
+its own invoices, and pay the government only the difference. ITC is
+normally an offset against GST owed, not a cash refund.
+
+**Which projects can use it**
+
+| Funding | GST charged to the funder? | ITC on purchases? |
+|---|---|---|
+| Research grants (e.g. ANRF) | No, research services paid for by grants are exempt | No |
+| Consultancy, and sponsored research billed with GST | Yes, usually 18% | Yes, subject to the usual conditions |
+
+On an exempt grant there is no GST collected to offset, so include GST in
+the equipment and consumables budget of the proposal. IRCC runs projects
+that charge GST in a separate "G series" so that ITC can be claimed.
+@fig-ircc-gst-costing shows how GST is added to a consultancy project.
+
+![Sample costing of a consultancy project: 18% GST (₹ 31,968) is added to the net project cost of ₹ 1,77,600. Slide 43, [IRCC project life-cycle presentation, October 2023](https://rndhelp.ircc.iitb.ac.in/sites/default/files/node/38/SP_CP_Lifecycle_circ_Oct_2023.pdf).](images/ircc-consultancy-gst-costing.png){#fig-ircc-gst-costing fig-alt="IRCC table of a sample consultancy costing. Net project cost is Rs. 1,77,600, GST at 18% is Rs. 31,968 and the total project cost is Rs. 2,09,568."}
+
+**Example.** A project bills its sponsor ₹ 10,00,000 plus 18% GST, and
+buys a workstation for ₹ 5,00,000 plus 18% GST.
+
+| | Without ITC | With ITC |
+|---|---|---|
+| GST collected from the sponsor | ₹ 1,80,000 | ₹ 1,80,000 |
+| GST paid on the workstation | ₹ 90,000 | ₹ 90,000 |
+| GST the Institute pays the government | ₹ 1,80,000 | ₹ 90,000 |
+| Net cost of the workstation | ₹ 5,90,000 | ₹ 5,00,000 |
+
+**What to do when buying from a project that charges GST**
+
+- Send the vendor's invoice to IRCC and let IRCC pay the vendor. IRCC
+  marks this route as preferred "to enable ITC", over drawing an advance
+  or buying the item yourself and claiming reimbursement
+(@fig-ircc-direct-purchase; slide 19 of the
+  [IRCC project life-cycle
+  presentation](https://rndhelp.ircc.iitb.ac.in/sites/default/files/node/38/SP_CP_Lifecycle_circ_Oct_2023.pdf)).
+- Ask the vendor for a tax invoice in the name of IIT Bombay that shows
+  the Institute's GSTIN. The [registration
+  certificate](https://rndhelp.ircc.iitb.ac.in/sites/default/files/node/679/GST_Registration_certificate_2025-08-19.pdf)
+  is on the [IRCC GST page](https://rndhelp.ircc.iitb.ac.in/gst).
+- Some items, such as food and catering, generally do not qualify for ITC.
+- If you are not sure whether your project charges GST, write to
+  ar.accounts@ircc.iitb.ac.in.
+
+![The three ways to pay for a direct purchase. IRCC marks sending the invoice to IRCC for payment to the vendor as preferred, to enable ITC. Slide 19, [IRCC project life-cycle presentation, October 2023](https://rndhelp.ircc.iitb.ac.in/sites/default/files/node/38/SP_CP_Lifecycle_circ_Oct_2023.pdf).](images/ircc-direct-purchase-itc.png){#fig-ircc-direct-purchase fig-alt="IRCC flowchart for direct purchases with three routes: advance drawn and bill settled; item purchased and reimbursement claimed; or, marked Preferred, invoice sent to IRCC for payment to the vendor to enable ITC. All three lead to an entry in the Tally Book or Dead Stock Register, then submission of the cash memo, invoice or receipt to IRCC."}
+
+**To be confirmed with IRCC:** whether the credit is returned to the
+project's budget or kept centrally by the Institute, and whether ITC is
+lost when a purchase is made through an advance or reimbursement.
+
+*Sources:* [IRCC project life-cycle presentation, October
+2023](https://rndhelp.ircc.iitb.ac.in/sites/default/files/node/38/SP_CP_Lifecycle_circ_Oct_2023.pdf)
+· [Notification No. 08/2024-Central Tax (Rate) dated 08.10.2024, entry
+44A](https://gstcouncil.gov.in/sites/default/files/2024-10/ctr-08-2024.pdf)
+· [IRCC How To's, 24.08.2021](https://rndhelp.ircc.iitb.ac.in/sites/default/files/node/1231/HowTos_24_Aug_2021.pdf)
+:::
 
 ## Disposal of scrap
 
