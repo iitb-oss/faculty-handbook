@@ -73,6 +73,13 @@ qualifications and pay.
   earned leave, pro rata, and no housing; see
   [renting privately](#sec:privaterent) for what to budget when
   moving in.
+- The exception on housing is a small amount of shared accommodation
+  that IRCC has for women newly recruited as full-time technical project staff
+  on IRCC-funded projects who have nowhere to stay in or around the
+  Mumbai Metropolitan Region. The PI nominates the staff member, places are first
+  come, first served, and the stay is limited to six months. Ask
+  [accommodation@ircc.iitb.ac.in](mailto:accommodation@ircc.iitb.ac.in)
+  about vacancies.
 - 89-day appointments are processed online on
   [Drona](https://drona.ircc.iitb.ac.in): the PI, or staff the PI
   delegates, submits the request under Project Staff Recruitment →

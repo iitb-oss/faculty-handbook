@@ -364,6 +364,17 @@ These Centres host a large number of sophisticated equipment and advanced facili
 1. [Sunita Sanghi Centre of Ageing and Neurodegenerative Diseases (SCAN)](https://www.scan.iitb.ac.in/)
 1. [Centre of Excellence on Membrane Technologies for Desalination, Brine Management, and Water Recycling](https://www.desaltm.in/)
 
+#### Microfactories
+
+The Microfactories are four fabrication labs (Ideation, Prototyping,
+Electrical and Mechanical); see the [facilities
+list](https://makerspace.iitb.ac.in/microfactory/facilities). Under the
+Microfactories Projects Initiative, faculty propose projects, for research,
+teaching or extra-curricular interest, and student groups from across the
+Institute build working prototypes over 2–3 months. The third round runs in
+the Spring Semester 2027, with proposals due by 28 December 2026. Contact:
+[microfac@iitb.ac.in](mailto:microfac@iitb.ac.in).
+
 #### Centre for Sophisticated Instruments and Facilities (CSIF) {#sec-csif}
 
 [CSIF](https://www.csif.iitb.ac.in/) runs the Institute's central research facilities, including SAIF, from the SAIF building. CRNTS has been subsumed into it. It gives all IITB users open access, through [Drona](https://drona.ircc.iitb.ac.in), to about 180 research instruments, and it runs an interdisciplinary PhD programme, CReST. Contact: head.csif@iitb.ac.in or office.csif@iitb.ac.in.

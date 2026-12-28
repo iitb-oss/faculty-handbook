@@ -9,19 +9,75 @@ While good teaching and research is likely reward enough, both you and
 the Institute would benefit from greater visibility and recognition of
 your achievements.
 
+## Who nominates {#sec:whonominates}
+
+Only the Mehndiratta Award requires a nomination by the Department Policy
+Committee (DPC). "Not mentioned" means that the latest call and form do not
+ask for DPC approval; check with your Head in case your academic unit has
+its own practice.
+
+| Award | Who nominates | Self-nomination | DPC approval |
+|:------|:--------------|:----------------|:-------------|
+| S. L. Mehndiratta Award | DPC, forwarded by the Head | No | **Required** |
+| Rakesh Mathur Awards | Any full-time Professor, forwarded by the Head | No | Not mentioned |
+| Class of 1973 Award | Yourself or any faculty member in your academic unit | Yes | Not mentioned |
+| IRCC Research Awards, including Early Research Achiever | Yourself or a nominator | Yes | Not mentioned |
+| Prof. Krithi Ramamritham Award | Yourself or a nominator | Yes | Not mentioned |
+| Dr. P. K. Patwardhan Technology Development Award | Head of the academic unit | No | Not mentioned |
+| INAE Young Engineer Award (external) | A Fellow of INAE, or your Head or Dean | No | Not mentioned |
+
 ## S. P. Sukhatme Excellence in Teaching Award
 
 Within IIT Bombay, the **S. P. Sukhatme Excellence in Teaching Award** is awarded to 15 faculty members across the Institute every year. Department teaching awards also recognise your teaching efforts. The teaching awards are based on student feedback. Since the guidelines for Excellence in Teaching Awards are currently
 undergoing revision, you may refer to recent Senate meeting minutes
 for updates on this.
 
-## Class of 1973 Faculty Award for Research Excellence
+## Awards for young PIs {#sec:youngpi}
+
+These awards are limited to faculty early in their careers. The IIT Bombay
+ones allow self-nomination, and their calls do not ask for DPC approval (see
+[Who nominates](#sec:whonominates)). The [Rakesh Mathur](#sec:rakeshmathur)
+and [Mehndiratta](#sec:mehndiratta) awards have no age limit, so young PIs
+can be nominated for those too.
+
+| Award | Who can apply | What you get | Usual deadline |
+|:------|:--------------|:-------------|:---------------|
+| Early Research Achiever Award (IRCC) | At least 2 years of service at IIT Bombay, at most 4 years as an independent investigator anywhere, and age 40 or below (45 for women with career breaks due to marriage or maternity) | Citation, ₹ 50,000, and the chance to seek up to ₹ 5,00,000 in IRCC funding | July |
+| Prof. Krithi Ramamritham Award for Creative Research | PhD within the last 8 years and age 40 or below | Citation and ₹ 1,00,000 | July |
+| Class of 1973 Faculty Award for Research Excellence | Assistant and Associate Professors | ₹ 1,00,000 | June |
+| INAE Young Engineer Award (external) | Indian citizens aged 35 or below (40 for women) with a degree in engineering or technology | Certificate, ₹ 25,000 and INAE Young Associateship until age 45 | 31 March |
+
+- *Early Research Achiever Award:* up to three a year, for individuals
+  only, and only once in a career. Age is counted on 31 December of the
+  award year.
+- *Krithi Ramamritham Award:* one a year, for a specific piece of creative
+  research done at IIT Bombay, primarily in engineering, and not for
+  cumulative career performance. Faculty of any department can apply, and
+  can receive it only once. Age is counted on 31 December of the award
+  year. You need four referees, at least three from outside IIT Bombay;
+  your Master's, PhD or postdoctoral advisors cannot be referees.
+- *Class of 1973 Award:* see [below](#sec:classof1973).
+- *INAE Young Engineer Award:* a Fellow of INAE, or your Head or Dean,
+  must sponsor the nomination. Age is counted on 1 January. The work must
+  have been done in India.
+
+New Assistant and Associate Professors also receive the [Young Faculty
+Fellowship](joining.qmd). For early-career research grants, see
+[External grants for new
+faculty](research-funding.qmd#external-grants-for-new-faculty).
+
+*Sources:* [IRCC Research Awards 2025 call, 01.07.2026](https://rndhelp.ircc.iitb.ac.in/sites/default/files/faculty-notices-attachments/2026-07-01-091800/signedcall-nominationsircc-awards-2025.pdf);
+[Prof. Krithi Ramamritham Award 2025 call, 25.06.2026](https://rndhelp.ircc.iitb.ac.in/sites/default/files/faculty-notices-attachments/2026-06-25-070800/signedcall-nomination-k-r-award-2025.pdf);
+[Class of 1973 Award 2026 guidelines](https://bighome.iitb.ac.in/index.php/s/9DKMDQ7B32DKoeA);
+[INAE Young Engineer Award guidelines](https://bighome.iitb.ac.in/index.php/s/2YqX68Txi7cjGCE).
+
+## Class of 1973 Faculty Award for Research Excellence {#sec:classof1973}
 There are several categories of research awards in IIT Bombay. The
 **Class of 1973 Faculty Award for Research Excellence** is awarded to
 sixteen faculty distributed across basic sciences, engineering
-sciences and design, applied sciences, and humanities and
+sciences and design, and applied sciences, humanities and
 management. The distribution of the awards is proportional to the
-number of Assistant and Associate Professors in the four
+number of Assistant and Associate Professors in the three
 categories. The selected faculty members will receive ₹‎ 1 lakh. If
 suitable awardee(s) is (are) not available in any year, the unused
 amount will remain in the endowment and will be carried over to the
@@ -41,7 +97,7 @@ example, for 2023 award, consider 2020, 2021, 2022), and (3) The
 candidate's curriculum vitae.
 
 
-## Rakesh Mathur Awards for the Excellence in Research
+## Rakesh Mathur Awards for the Excellence in Research {#sec:rakeshmathur}
 The **Rakesh Mathur Awards for the Excellence in Research** are
 instituted in honour of two former Professors of the Institute, and
 each of these awards carries a citation and a cash incentive of ₹ 5,00,000. They are
@@ -55,11 +111,17 @@ Guidelines for nominations for these two awards are:
 
   - This is a one-time award given based on research work undertaken at IIT Bombay during the last ten years.
   - There is no age bar for these awards.
-  - Nomination for the award can be made by any full Professor of the Institute. Self-nomination is not allowed.
-	- Institute functionaries, with the exception of Heads of Academic Units, are not eligible for these awards.
+  - Any full-time Professor of the Institute can nominate, with a cover letter on the nominee's specific achievements. Self-nomination is not allowed.
+  - The Head forwards the nomination. The nominee names two external experts and the Head names two more.
+  - Nominations sent last year may be updated and sent again.
+  - Institute functionaries directly involved in the selection process are not eligible.
 
-A search-cum-selection committee chaired by the Director, with external experts, selects the awardees, who give a talk on their research to the Institute community. The awards are conferred on Foundation Day. For 2026, nominations closed on 21 December 2026, with awards to be conferred on 10 March 2027; send the filled [nomination form](https://rndhelp.ircc.iitb.ac.in/ircc-notifications/faculty-notices/2026-11-20-104600/nomination-form-rakesh-mathur-awards-2026) in .docx and .pdf to [awards@ircc.iitb.ac.in](mailto:awards@ircc.iitb.ac.in). Earlier recipients are listed at [rnd.iitb.ac.in/awards](http://rnd.iitb.ac.in/awards).
+*Source:* [Guidelines, Rakesh Mathur Awards 2026](https://rndhelp.ircc.iitb.ac.in/sites/default/files/faculty-notices-attachments/2026-11-20-104600/guidelines-and-format-rakesh-mathur-awards-2026.docx).
 
+A search-cum-selection committee chaired by the Director, with external experts, selects the awardees, who give a talk on their research to the Institute community. The awards are conferred on Foundation Day. For 2026, the nomination deadline was extended to 28 December 2026, with awards to be conferred on 10 March 2027; send the filled [nomination form](https://rndhelp.ircc.iitb.ac.in/ircc-notifications/faculty-notices/2026-11-20-104600/nomination-form-rakesh-mathur-awards-2026) in .docx and .pdf to [awards@ircc.iitb.ac.in](mailto:awards@ircc.iitb.ac.in). Earlier recipients are listed at [rnd.iitb.ac.in/awards](http://rnd.iitb.ac.in/awards).
+
+
+## IRCC Research Awards
 
 The IRCC Research awards include:
 
@@ -81,12 +143,12 @@ The IRCC Research awards include:
 
 4. _Early research achiever award (up to 3 awards for the year):_ To
    recognize young researchers who have already shown their potential
-   for producing outstanding original work. Only individuals can be
-   nominated for this award  - the person being nominated should
-   preferably have completed 2 to 3 years but should not have
-   completed 4 years of service in IIT Bombay and must not be more
-   than 40 years of age. An individual can get this award only once in
-   his/her career.
+   for producing outstanding original work. See [Awards for young
+   PIs](#sec:youngpi) for eligibility.
+
+Self-nomination is allowed. After winning in one category, you cannot be
+nominated in it again for five years, but you can be nominated in the others.
+
 Each of the IRCC awards will consist of a citation and a cash prize of ₹ 50,000
 (Rupees Fifty Thousands only). The cash prize will be given to nominated
 researcher (candidate) at IIT Bombay. In addition, the awardee(s) will
@@ -110,7 +172,7 @@ will also be eligible for all the privileges extended to a Professor
 Emeritus.
 
 
-## S. L. Mehndiratta Award for Breakthrough Research
+## S. L. Mehndiratta Award for Breakthrough Research {#sec:mehndiratta}
 
 Prof. S. L. Mehndiratta, a former faculty member, endowed this award
 for breakthrough research in science, engineering and technology. The
@@ -120,10 +182,19 @@ are eligible. The awardee receives a citation and ₹ 2.5 lakhs on
 Foundation Day (10 March) and gives a talk to the Institute community.
 A search-cum-selection committee chaired by the Director, with external
 experts, selects the awardee. The Dean (R&D) calls for
-nominations in December; the guidelines and nomination format are on the
-[IRCC notice](https://rndhelp.ircc.iitb.ac.in/ircc-notifications/faculty-notices/2026-12-02-084700/prof-s-l-mehndiratta-award-breakthrough-research-2026).
+nominations in December. For 2026, the nomination deadline was extended to
+31 December 2026.
+
+  - This is a one-time award for research done at IIT Bombay during the last ten years (for 2026, from 1 January 2017).
+  - There is no age bar.
+  - The Department Policy Committee (DPC) of the academic unit makes the nomination, with a cover letter justifying why the research counts as a breakthrough. Self-nomination is not allowed.
+  - The DPC suggests four external experts and may take suggestions from the nominee.
+  - Institute functionaries directly involved in the selection process are not eligible.
+  - The Head sends the form from the Head's official email, in .docx and .pdf, to [awards@ircc.iitb.ac.in](mailto:awards@ircc.iitb.ac.in). The form is on the [IRCC notice](https://rndhelp.ircc.iitb.ac.in/ircc-notifications/faculty-notices/2026-12-02-084700/prof-s-l-mehndiratta-award-breakthrough-research-2026).
+
+*Source:* [Guidelines, Prof. S. L. Mehndiratta Award 2026](https://rndhelp.ircc.iitb.ac.in/sites/default/files/faculty-notices-attachments/2026-12-02-084700/guidelines-and-format-prof-s-l-mehndiratta-award-2026.pdf).
 
 ## Other awards
-Other IRCC awards include the Dr. P.K. Patwardhan Technology Development awards and the Prof. Krithi Ramamritham Award for creative research. More details and the procedure to apply for these awards is available on the [IRCC Awards webpage](https://rnd.iitb.ac.in/awards).
+Other IRCC awards include the Dr. P.K. Patwardhan Technology Development awards. More details and the procedure to apply for these awards is available on the [IRCC Awards webpage](https://rnd.iitb.ac.in/awards).
 
 There are also several external awards and fellowships that you can apply for. One such list (from IIT Kanpur) is available [here](https://www.iitk.ac.in/dofa/awards-honors).

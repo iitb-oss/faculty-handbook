@@ -132,6 +132,23 @@ We also encourage you to see the [PwD awareness website](https://sites.google.co
 insight on how you can make the learning experience more suited for
 students who face certain disabilities.
 
+## Academic calendar
+
+The official academic calendar is the PDF on the Academic Office's
+[calendar and timetable page](https://acad.iitb.ac.in/academics/calendar-and-timetable).
+ASC also runs a public calendar, "IITB Academic Calendar 2026-27", with
+selected dates and deadlines from the revised calendar, from 28 December
+2026 to July 2027. To see them in your own calendar app:
+
+- *Google Calendar:* [add the calendar](https://calendar.google.com/calendar/r?cid=c_0c97eded20e2f3317473b2ebd7030b8290c3478637d8792f0b0f9f9ae8ba3650%40group.calendar.google.com).
+- *Apple Calendar, Outlook and others:* subscribe to
+  [this iCal address](https://calendar.google.com/calendar/ical/c_0c97eded20e2f3317473b2ebd7030b8290c3478637d8792f0b0f9f9ae8ba3650%40group.calendar.google.com/public/basic.ics)
+  (copy the link). In Apple Calendar, use File → New Calendar
+  Subscription; in Outlook on the web, Add calendar → Subscribe from web.
+
+Subscribe instead of importing a copy, so that later revisions reach you.
+If the two differ, follow the PDF.
+
 ## Course registration
 
 - Registration is the student's responsibility, and a student who has

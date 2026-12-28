@@ -61,7 +61,7 @@ gets a feedback on the effectiveness of her teaching through a system
 of online course evaluation by students, which happens at the end of
 the teaching semester.
 
-Students should be encouraged to participate in the mid-term and end-term course feedback processes. The feedback from mid-term evaluation process may be used constructively for improvement in the course delivery. Teaching evaluations should be taken seriously, and introspection helps one become a better teacher.
+Students should be encouraged to participate in the mid-term and end-term course feedback processes. The feedback from mid-term evaluation process may be used constructively for improvement in the course delivery. Teaching evaluations should be taken seriously, and introspection helps one become a better teacher. To see the feedback for your courses, log in to [ASC](https://asc.iitb.ac.in) and go to Academic → Course Feedback → Course Feedback Report.
 
 ## PhD supervision
 
