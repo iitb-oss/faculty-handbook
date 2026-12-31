@@ -6,6 +6,7 @@ project:
     - robots.txt
     - iitb-og-card.png
     - google7de73c713dfe669a.html
+    - iitb-academic-calendar-2027.ics
   pre-render: set-date.py
   post-render: seo-postrender.py
 

@@ -1,6 +1,6 @@
 ---
-description: "Resources and support for teaching at IIT Bombay: Moodle, lecture capture, teaching assistants, and pedagogy support."
-keywords: "IITB teaching resources, Moodle IITB, lecture capture, teaching assistants, pedagogy"
+description: "Resources and support for teaching at IIT Bombay: Moodle, lecture capture, teaching assistants, the 2027 academic calendar, course registration, and examinations."
+keywords: "IITB teaching resources, IITB academic calendar 2027, Spring semester 2027, Summer term 2027, Moodle IITB, lecture capture, teaching assistants, pedagogy"
 ---
 
 # Resources for Teaching {#sec:teachingresources}
@@ -148,6 +148,164 @@ selected dates and deadlines from the revised calendar, from 28 December
 
 Subscribe instead of importing a copy, so that later revisions reach you.
 If the two differ, follow the PDF.
+
+Because the ASC calendar currently omits the last date of first
+half-semester instruction (19 February 2027) and still lists
+Commencement 2027 on 1 May instead of 8 May 2027, this handbook also
+publishes a 2027 iCalendar file generated directly from the revised PDF
+(all 75 milestones and deadlines from the tables below):
+
+- *Google Calendar:* [add by URL](https://calendar.google.com/calendar/r?cid=webcal://iitb-oss.github.io/faculty-handbook/iitb-academic-calendar-2027.ics)
+  (or use Add calendar → From URL with the `.ics` link below).
+- *Apple Calendar, Outlook and others:* subscribe to or download
+  [iitb-academic-calendar-2027.ics](https://iitb-oss.github.io/faculty-handbook/iitb-academic-calendar-2027.ics).
+
+The tables below list the 2027 dates from the revised [Academic Calendar
+for 2026–2027](https://acad.iitb.ac.in/sites/default/files/AcademicCalendar.pdf)
+(Spring Semester 2027, Summer Term 2027, project and dissertation
+schedules, and special academic events). Registration windows that began
+in late December 2026 and close on 1 January 2027 are included.
+
+### Spring Semester 2027
+
+| Event | Date |
+|:------|:-----|
+| Semester registration (on-roll UG, PG and PhD) | 29 December 2026 (Tuesday) – 1 January 2027 (Friday) |
+| Reporting, orientation and semester registration (PhD new entrants) | 31 December 2026 (Thursday) – 1 January 2027 (Friday) |
+| **Spring Semester lectures (start and end)** | **4 January 2027 (Monday) – 16 April 2027 (Friday)** |
+| Last date for late registration (with fine) | 11 January 2027 (Monday) |
+| Last date for course adjustment | 11 January 2027 (Monday) |
+| Dropping of first half-semester and full-semester courses | 12 January 2027 (Tuesday) – 25 January 2027 (Monday) |
+| Faculty Advisor–students get-together I | 13 January 2027 (Wednesday) |
+| Last date for approving course registration by Faculty Advisor | 15 January 2027 (Friday) |
+| Dropping of full-semester courses with "W" grade | 26 January 2027 (Tuesday) – 15 March 2027 (Monday) |
+| Last date for pending eligibility documents for PG new entrants (final-year marksheet, provisional certificate, release order, etc.; TA-ship released only after submission) | 29 January 2027 (Friday) |
+| Issuance of mid-semester examination timetable by Academic Office | 8 February 2027 (Monday) |
+| Final course feedback for first half-semester courses | 12 February 2027 (Friday) – 19 February 2027 (Friday) |
+| Award of DX grades for first half-semester courses | 15 February 2027 (Monday) – 17 February 2027 (Wednesday) |
+| Last date of instruction/lectures for first half-semester courses | 19 February 2027 (Friday) |
+| **Mid-semester examination (full-semester courses) and end-semester examination (first half-semester courses)** | **20 February 2027 (Saturday) – 1 March 2027 (Monday)** |
+| Showing evaluated answer scripts / in-sem performance (first half-semester courses and mid-semester exam of full-semester courses) | 20 February 2027 (Saturday) – 8 March 2027 (Monday) |
+| Online submission of grades for first half-semester courses | 20 February 2027 (Saturday) – 9 March 2027 (Tuesday) |
+| Late grading request for first half-semester courses by Instructor (ASC grading interface) | 20 February 2027 (Saturday) – 10 March 2027 (Wednesday) |
+| Online correction of grades for first half-semester courses by Instructor | 20 February 2027 (Saturday) – 17 March 2027 (Wednesday) |
+| Dropping of second half-semester courses | 1 March 2027 (Monday) – 22 March 2027 (Monday) |
+| Instruction/lectures begin for second half-semester courses | 2 March 2027 (Tuesday); lectures for 1 March 2027 (Monday) compensated on 6 March 2027 (Saturday) |
+| Online submission of late grades for first half-semester courses by Instructor | 11 March 2027 (Thursday) – 17 March 2027 (Wednesday) |
+| Re-exam and online grading for first half-semester courses (re-exam conducted by concerned academic units) | 11 March 2027 (Thursday) – 17 March 2027 (Wednesday) |
+| Faculty Advisor–students get-together II | 24 March 2027 (Wednesday) |
+| Final course feedback for full-semester courses | 2 April 2027 (Friday) – 18 April 2027 (Sunday) |
+| Issuance of end-semester examination timetable by Academic Office | 5 April 2027 (Monday) |
+| Final course feedback for second half-semester courses | 9 April 2027 (Friday) – 18 April 2027 (Sunday) |
+| Award of DX grades for full-semester and second half-semester courses | 12 April 2027 (Monday) – 14 April 2027 (Wednesday) |
+| Last date of instruction/lectures | 16 April 2027 (Friday) |
+| **End-semester examination** | **20 April 2027 (Tuesday) – 3 May 2027 (Monday)** |
+| Showing evaluated answer scripts / in-sem performance (second half-semester and full-semester courses) | 20 April 2027 (Tuesday) – 7 May 2027 (Friday) |
+| Online submission of grades for full-semester and second half-semester courses | 20 April 2027 (Tuesday) – 10 May 2027 (Monday) |
+| Late grading request for second half-semester and full-semester courses by Instructor (ASC grading interface) | 20 April 2027 (Tuesday) – 11 May 2027 (Tuesday) |
+| Online correction of grades for second half-semester and full-semester courses by Instructor | 20 April 2027 (Tuesday) – 17 May 2027 (Monday) |
+| Payment of fees for Autumn Semester 2027–28 | 1 May 2027 (Saturday) – 15 July 2027 (Thursday) |
+| Summer vacation | 8 May 2027 (Saturday) – 15 July 2027 (Thursday) |
+| Re-exam and online grading for second half-semester and full-semester courses by Instructor (re-exam conducted by concerned academic units) | 11 May 2027 (Tuesday) – 17 May 2027 (Monday) |
+| Online submission of late grades for second half-semester and full-semester courses by Instructor | 12 May 2027 (Wednesday) – 17 May 2027 (Monday) |
+| Auto conversion of "FF" and "II" grades to "FR" | 18 May 2027 (Tuesday) |
+| Last date for end of academic activities for Spring Semester | 18 May 2027 (Tuesday) |
+| Calculation of SPI/CPI | 19 May 2027 (Wednesday) |
+| Last date for transfer to Academic Support Programme (ASP) / Academic Probation (AP) | 19 May 2027 (Wednesday) |
+| Interim/placement re-tagging for pre-final year students and graduation re-tagging for final year students | 19 May 2027 (Wednesday) – 13 July 2027 (Tuesday) |
+| Application timeline for IDDDP conversion | 18 June 2027 (Friday) – 13 July 2027 (Tuesday) |
+| Payment of fees (with fine) for Autumn Semester 2027–28 | 16 July 2027 (Friday) – start date of registration for Autumn Semester 2027–28 |
+
+### Summer Term 2027
+
+| Event | Date |
+|:------|:-----|
+| Last date to receive list of summer courses from academic units | 1 May 2027 (Saturday) |
+| Display of summer courses list on ASC | 8 May 2027 (Saturday) |
+| Registration | 15 May 2027 (Saturday) – 20 May 2027 (Thursday) |
+| Instruction begins | 21 May 2027 (Friday) |
+| Last date for course adjustment | 28 May 2027 (Friday) |
+| Last date of instruction | 13 July 2027 (Tuesday) |
+| **Term-end final examination** | **14 July 2027 (Wednesday) – 18 July 2027 (Sunday)** |
+| Last date for showing evaluated answer scripts | 20 July 2027 (Tuesday) |
+| Online submission of grades | 14 July 2027 (Wednesday) – 21 July 2027 (Wednesday) |
+| Last date of academic activities | 21 July 2027 (Wednesday) |
+| Graduation re-tagging for final year students (for students registered for summer courses) | 22 July 2027 (Thursday) – 28 July 2027 (Wednesday) |
+
+### Projects, dissertations and PhD Annual Progress Seminar (2027)
+
+B.Tech., B.S., B.Des. and M.Des. students register for projects during
+semester registration; Stage II for Dual Degree, M.Tech. and MPP is
+registered with Stage I grade submission.
+
+| Programme / stage | Report submission by | Presentation / assessment by | Grade submission by |
+|:------------------|:---------------------|:-----------------------------|:--------------------|
+| B.Tech. / B.S. (Stages I and II) | Last date of instruction | Last date of grading | Last date of grading |
+| B.Des. (Stages I and II) | — | Handled internally by IDC | Last date of grading |
+| M.Des. Project II (2025–2027 batch) | Handled internally by IDC | Handled internally by IDC | Last date of grading |
+| Dual Degree (B.Tech. + M.Tech., 2022–2027 batch), Stage II | 23 June 2027 (Wednesday) | 30 June 2027 (Wednesday) | 2 July 2027 (Friday) |
+| M.Tech. (full-time 2025–2027; part-time 2024–2027), Stage II | 23 June 2027 (Wednesday) | 30 June 2027 (Wednesday) | 2 July 2027 (Friday) |
+| MPP (full-time 2025–2027; part-time 2024–2027), Stage II | 23 June 2027 (Wednesday) | 30 June 2027 (Wednesday) | 2 July 2027 (Friday) |
+| M.Des. Project III (2025–2027 batch) | 23 June 2027 (Wednesday) | 30 June 2027 (Wednesday) | 2 July 2027 (Friday) |
+
+For PhD Annual/Bi-annual Progress Seminars (APS/BPS) and M.S./M.Des. by
+Research (BPS), submit the progress report one week before the
+presentation/assessment date.
+
+| Programme / semester | Presentation / assessment | Evaluation report to PGAPEC by |
+|:---------------------|:--------------------------|:-------------------------------|
+| M.S. / M.Des. by Research (BPS), Autumn (PGAPEC deadline in 2027) | 2 November – 31 December 2026 | 5 January 2027 (Tuesday) |
+| PhD (APS / BPS), Spring | First day of Spring registration – 26 February 2027 (Friday) | 4 March 2027 (Thursday) |
+| M.S. / M.Des. by Research (BPS), Spring | 1 May 2027 (Saturday) – 30 June 2027 (Wednesday) | 2 July 2027 (Friday) |
+
+- For project, dissertation and credit seminar presentations, submit the
+  report or dissertation at least seven days before the presentation or
+  assessment date.
+- PhD students supported by CSIR, UGC or similar funding agencies may
+  schedule their APS according to the funding agency's requirements,
+  maintaining a consistent schedule.
+- Academic units may spread Master's and Dual Degree dissertation
+  evaluations across the permissible window to allow adjustments and
+  avoid overloading faculty on a single day.
+
+### Special academic events (2027)
+
+| Event | Date |
+|:------|:-----|
+| **Spring Session of 65th Convocation** | **27 February 2027 (Saturday)** |
+| **Commencement 2027 (for 65th Convocation)** | **8 May 2027 (Saturday)** |
+
+Students completing their academic graduation requirements from
+6 August 2026 (tentative) up to the February 2027 Senate meeting are
+included in the Spring Session of the 65th Convocation.
+
+### Academic committee meetings and calendar notes
+
+- *UGPC / PGPC / UGPGPC meetings (tentative):* usually on a Wednesday,
+  two to three weeks before a Senate meeting.
+- *PGAPEC meetings:* usually on the last Wednesday of every month.
+- *ASP Committee and UGAPEC / PGAPEC academic performance reviews:* held
+  after the last date of academic activities for the semester.
+- *Senate meetings:* listed separately on the Academic Office's
+  [calendar and timetable page](https://acad.iitb.ac.in/academics/calendar-and-timetable).
+- Registration for second half-semester courses must also be completed
+  at the beginning of the semester.
+- Saturdays are included in both mid-semester and end-semester
+  examination dates.
+- Classes missed due to public holidays may be compensated on Saturdays
+  (before 5:30 PM) with intimation to the Dean (AP), subject to
+  classroom availability.
+- Presentations and grade submissions for credit seminars must finish by
+  the last date of grade submission; NPTEL/SWAYAM grades (if opted for)
+  are submitted during the online grade submission window.
+- The Academic Office registers students for Semester Exchange courses
+  when they return from foreign institutes.
+- Attendance at Teaching Assistant (TA) orientation programmes is
+  mandatory for TAs; absence carries a financial penalty in scholarship
+  or financial support. Academic units and instructors of Institute core
+  courses organise these orientations in a format suited to their TAs.
+
+*Source:* [Academic Calendar for 2026–2027 (Revised)](https://acad.iitb.ac.in/sites/default/files/AcademicCalendar.pdf).
 
 ## Course registration
 
