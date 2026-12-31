@@ -17,27 +17,38 @@ respective position. The application form requires each candidate to
 furnish information about their work during the assessment period
 (that is, period being held in the current position).
 
-## Experience (Required on the date of application):
+## Eligibility criteria
 
-_Professor:_ A minimum of ten years teaching/research/professional
-experience of which at least 4 years should be at the level of
-Associate Professor in a research organization or industry as on the
-date of application.  The candidate should have demonstrated
-leadership in research in a specific area of specialization in terms
-of guidance of PhD students, strong record of publications in
-reputed journals and conferences, patents, laboratory/course
-development and/or other recognized relevant professional activities.
+::: {.review}
+_Professor:_ A minimum of 10 years post-PhD
+teaching/research/professional experience, of which at least 4 years
+should be at the level of Associate Professor in IITs, IISc, IISERs,
+IIMs or at an equivalent level in any other Indian/foreign
+institution or university of comparable standards. The candidate
+should have demonstrated leadership in research in a specific area,
+with an excellent record of publications in reputed journals and
+conferences, and should have graduated PhD student(s). It is
+desirable that the candidate has carried out laboratory development,
+course development, technology development, or innovative work
+leading to patents, has generated sufficient funding for research,
+and has external recognition in the area of specialization.
 
+_Associate Professor:_ A minimum of 6 years post-PhD
+teaching/research/professional experience, of which 3 years should
+be at the level of Assistant Professor Grade I in IITs, IISc, IISERs,
+IIMs or at an equivalent level in any other Indian/foreign
+university, institution or industry of comparable level. The
+candidate should have demonstrated research ability with an excellent
+record of publications in reputed journals and conferences and
+supervision of PhD student(s). It is desirable that the candidate has
+carried out laboratory development, course development, technology
+development, or innovative work leading to patents, and has generated
+sufficient funding for research. The criterion of supervision of PhD
+students may be relaxed for candidates who have joined from industry.
 
-_Associate Professor:_ A minimum of six years'
-teaching/research/professional experience of which 3 years should be
-at the level of Assistant Professor Grade I, Senior Scientific
-Officer/Senior Design Engineer in a research organization or
-industry. The candidate should have demonstrated adequate experience
-of independent research in terms of guidance of M.Tech. and
-PhD students, publications in reputed journals and conferences,
-patents, laboratory/course development and/or other recognized
-relevant professional activities.
+*Source:* [Eligibility criteria and application
+form](https://drive.google.com/drive/folders/1ehnrsYGzYNHehQ3na-IvZ0fYWlEoREn4?usp=sharing).
+:::
 
 ## Institute Faculty Advisory Committee
 
@@ -94,7 +105,7 @@ respective academic units for consideration. IFAC takes into account
 the shortlisting done by the academic unit and verifies that the
 criteria approved by the IFAC have been satisfied.
 
-**Referees and online submission (Promotions 2026 advertisement)**
+**Referees and online submission ([Promotions 2027]{.review} advertisement)**
 
 - Former (PhD/post-doc) advisers/mentors and co-authors/collaborators
   can be included in the candidate's referee list, but should not be
@@ -104,12 +115,32 @@ criteria approved by the IFAC have been satisfied.
 - The candidate fills in four referee names on the last page of the
   application form and submits it to the Head of the academic unit.
   The referee list is not uploaded with the application.
-- Applications are uploaded on the OCS portal as a single zip file
-  containing, in order: the summary sheet, the application form
-  (excluding the referee list), the CV, and three best papers.
 
-*Source:* [Eligibility criteria, application form and summary
-sheet](https://drive.google.com/drive/folders/1ehnrsYGzYNHehQ3na-IvZ0fYWlEoREn4?usp=sharing).
+::: {.review}
+- Assessment covers teaching, research, leadership, and other
+  contributions including technology translation and outreach to society,
+  industry and government.
+- Applications are submitted on [MyIITB](https://my.iitb.ac.in/b/) →
+  PRAGATI → *Apply for Promotion* using your LDAP credentials (for the
+  2027 round, eligibility is counted as on 31 December 2026 and the
+  deadline is 18 January 2027). Upload or complete five items on the
+  portal:
+  1. Summary sheet (filled on the portal itself).
+  2. Filled application form (excluding the referee list on the last page).
+  3. CV.
+  4. Three best papers.
+  5. A presentation (PDF), uploaded at the time of application, covering
+     Faculty Profile; Teaching; Research; Student Guidance; Industry
+     outreach and technology translation; Societal and Government
+     outreach; Service to Institution, Profession & Community; and
+     Vision Statement & Other relevant Information.
+- For queries on portal submission, write to
+  [dean.fa.office@iitb.ac.in](mailto:dean.fa.office@iitb.ac.in)
+  (extension 7009/9001).
+:::
+
+*Source:* [Eligibility criteria and application
+form](https://drive.google.com/drive/folders/1ehnrsYGzYNHehQ3na-IvZ0fYWlEoREn4?usp=sharing).
 
 ## Peer Review
 

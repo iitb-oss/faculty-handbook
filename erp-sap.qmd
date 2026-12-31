@@ -48,10 +48,12 @@ Currently, following IT systems are available to faculty members:
     [EDP@iitb.ac.in](mailto:EDP@iitb.ac.in).
   - [MyIITB](https://my.iitb.ac.in) is the single sign-on portal from
     ASC for Institute services. It hosts the online newspaper
-    reimbursement claim ([my.iitb.ac.in/b/claims](https://my.iitb.ac.in/b/claims/))
-    and a Project Dashboard ([my.iitb.ac.in/b/my-projects](https://my.iitb.ac.in/b/my-projects))
+    reimbursement claim ([my.iitb.ac.in/b/claims](https://my.iitb.ac.in/b/claims/)),
+    a Project Dashboard ([my.iitb.ac.in/b/my-projects](https://my.iitb.ac.in/b/my-projects))
     showing each of your sponsored and consultancy projects with funds
-    received, expenditure, blocked amount and available balance. Off campus, use the VPN.
+    received, expenditure, blocked amount and available balance[, and
+    the PRAGATI portal for faculty promotion and Chair Professorship
+    applications]{.review}. Off campus, use the VPN.
   - The IITB VPN uses Institute single sign-on (SSO); the old LDAP-based
     VPN has been discontinued. Download the
     [configuration file](https://www.cc.iitb.ac.in/authenticate/attachments/vpn/secure/CONFIG/IITBVPN.ovpn)
